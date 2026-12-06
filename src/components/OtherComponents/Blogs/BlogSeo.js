@@ -44,6 +44,25 @@ export function buildArticleSchemas(blog) {
       publisher: organization,
       about: blog.tags.map((name) => ({ "@type": "Thing", name })),
     },
+    ...(blog.reviewedBy
+      ? [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": url,
+            url,
+            name: blog.title,
+            reviewedBy: {
+              "@type": "Person",
+              name: blog.reviewedBy.name,
+              ...(blog.reviewedBy.role ? { jobTitle: blog.reviewedBy.role } : {}),
+              ...(blog.reviewedBy.url ? { url: blog.reviewedBy.url, sameAs: [blog.reviewedBy.url] } : {}),
+              worksFor: organization,
+            },
+            ...(blog.reviewedDate ? { lastReviewed: blog.reviewedDate } : {}),
+          },
+        ]
+      : []),
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",

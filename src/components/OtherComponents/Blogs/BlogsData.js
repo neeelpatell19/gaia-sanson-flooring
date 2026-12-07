@@ -18,6 +18,126 @@
 
 const BlogsData = [
   {
+    id: 79,
+    slug: "hexagon-acoustic-panels",
+    title: "Hexagon Acoustic Panels: Design, Placement and Fixing",
+    seoTitle: "Hexagon Acoustic Panels: Design and Installation | GAIA",
+    metaDescription:
+      "Do hexagon acoustic panels work? How to design a hexagon wall, where the panels work best, how they are fixed and what GAIA PET hexagons are made of.",
+    excerpt:
+      "A feature wall that also absorbs sound: how to plan, colour and fix hexagon panels.",
+    category: "Acoustic Panels",
+    cluster: "acoustic-panels",
+    tags: ["Hexagon Panels", "Acoustic Panels", "Wall Design"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-07",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-07",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/hexagon-acoustic-panels/hero-pet-acoustic-panels-wall.webp",
+    coverImageAlt:
+      "Wall covered in white, grey and black hexagon acoustic panels in a gradient above a white counter",
+    ogImage:
+      "/Images/Blogs/hexagon-acoustic-panels/og-hexagon-acoustic-panels.jpg",
+    relatedProduct: {
+      name: "Acoustic PET Panels",
+      path: "/acoustic-pet-panels",
+    },
+    faqs: [
+      {
+        question: "Are hexagon acoustic panels better than square panels?",
+        answer:
+          "Not acoustically: absorption depends on area, thickness and mounting, not shape. Hexagons are chosen for their look and flexible layouts.",
+      },
+      {
+        question: "How many hexagon panels do I need?",
+        answer:
+          "Work out the area of absorption the room needs, then divide by the area of one hexagon. A dense pattern absorbs more than a scattered one.",
+      },
+      {
+        question: "Can hexagon panels be in brand colours?",
+        answer:
+          "Yes. PET panels come in a wide range of colours, so walls can use a base colour with brand-colour accents.",
+      },
+      {
+        question: "Can hexagon panels go on a ceiling?",
+        answer:
+          "Yes, if they are fixed securely to a sound surface. On ceilings, larger clouds or baffles are often easier to install and absorb more per square metre.",
+      },
+      {
+        question: "Do hexagon panels work in home offices?",
+        answer:
+          "Yes. A cluster behind the desk or on the wall facing it reduces echo on video calls and adds colour to the room.",
+      },
+    ],
+  },
+  {
+    id: 78,
+    slug: "carpet-tiles-vs-laminate-flooring",
+    title: "Carpet Tiles vs Laminate Flooring: Which Is Better?",
+    seoTitle: "Carpet Tiles vs Laminate Flooring: Which Is Better? | GAIA",
+    metaDescription:
+      "Carpet tiles vs laminate compared on noise, comfort, spills, repairs and looks, with where each floor works best in Indian homes and offices.",
+    excerpt:
+      "Two popular floors, compared on the things that matter day to day: noise, comfort, spills, repairs and looks.",
+    category: "Carpet Tiles",
+    cluster: "flooring-choices",
+    tags: ["Carpet Tiles", "Laminate", "Comparison"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-07",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-07",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/carpet-tiles-vs-laminate-flooring/hero-home-office-grey-carpet-tiles.webp",
+    coverImageAlt:
+      "Home office with a timber desk and black chair on grey patterned carpet tiles, against a peach wall",
+    ogImage:
+      "/Images/Blogs/carpet-tiles-vs-laminate-flooring/og-carpet-tiles-vs-laminate-flooring.jpg",
+    relatedProduct: {
+      name: "Carpet Tiles",
+      path: "/carpet-tiles",
+    },
+    faqs: [
+      {
+        question: "Is laminate cheaper than carpet tiles?",
+        answer:
+          "Prices vary widely for both, depending on grade and installation. Compare the full cost, including underlay, adhesive, installation and future repairs.",
+      },
+      {
+        question: "Can laminate be used in an office?",
+        answer:
+          "Yes, in lower-traffic, dry areas, but it is louder underfoot than carpet. Carpet tiles are more common in open-plan offices for that reason.",
+      },
+      {
+        question: "Is carpet or laminate better for allergies?",
+        answer:
+          "Both can be kept clean. Hard floors are easier to wipe; carpet needs regular vacuuming with a good filter. Follow your doctor's advice for specific conditions.",
+      },
+      {
+        question: "Can carpet tiles and laminate be used in the same home?",
+        answer:
+          "Yes. Many homes use laminate in living areas and carpet tiles in bedrooms, home offices and home theatres. Finish the junctions with a proper edge strip.",
+      },
+      {
+        question: "Which lasts longer, carpet tiles or laminate?",
+        answer:
+          "It depends on use and care. Carpet tiles have the advantage that worn or stained tiles can be replaced singly, extending the life of the floor.",
+      },
+    ],
+  },
+  {
     id: 77,
     slug: "carpet-tile-backing",
     title: "Carpet Tile Backing Explained: Bitumen, PVC and Cushion Backs",

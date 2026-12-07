@@ -37,7 +37,7 @@
             <span>{{ blog.location }}</span>
           </div>
           <div v-if="blog.reviewedBy" class="blog-detail-meta-row">
-            <span>Reviewed by {{ blog.reviewedBy.name }}<template v-if="blog.reviewedBy.role">, {{ blog.reviewedBy.role }}</template></span>
+            <span>Reviewed by <a v-if="blog.reviewedBy.url" :href="blog.reviewedBy.url" target="_blank" rel="noopener noreferrer">{{ blog.reviewedBy.name }}</a><template v-else>{{ blog.reviewedBy.name }}</template><template v-if="blog.reviewedBy.role">, {{ blog.reviewedBy.role }}</template></span>
           </div>
           <div class="blog-detail-meta-row">
             <span>{{ formatBlogDate(blog.publishedDate) }}</span>

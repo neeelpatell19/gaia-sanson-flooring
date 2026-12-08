@@ -18,6 +18,109 @@
 
 const BlogsData = [
   {
+    id: 81,
+    slug: "conference-room-flooring",
+    title: "Conference Room Flooring: How to Choose",
+    seoTitle: "Conference Room Flooring: How to Choose | GAIA",
+    metaDescription:
+      "How to choose conference room flooring: why carpet tiles suit boardrooms, which construction to use, how to plan cables and how the floor affects calls.",
+    excerpt:
+      "A floor for rooms where people talk, present and join video calls, and how to get it right.",
+    category: "Carpet Tiles",
+    cluster: "office-design",
+    tags: ["Carpet Tiles", "Conference Rooms", "Office"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-08",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/conference-room-flooring/hero-meeting-cabin-blue-acoustic-wall.webp",
+    coverImageAlt:
+      "Meeting cabin with a blue acoustic wall, a white desk and patterned carpet tiles in grey, white and black",
+    ogImage:
+      "/Images/Blogs/conference-room-flooring/og-conference-room-flooring.jpg",
+    relatedProduct: {
+      name: "Carpet Tiles",
+      path: "/carpet-tiles",
+    },
+    faqs: [
+      {
+        question: "Is carpet or vinyl better for a boardroom?",
+        answer:
+          "Carpet is quieter under chairs and helps speech sound clearer. Vinyl suits pantries and areas with frequent spills.",
+      },
+      {
+        question: "Do I need chair mats on carpet tiles in a meeting room?",
+        answer:
+          "Usually not, if chairs have castors suited to carpet and the construction is dense. Mats help under chairs that spin on one spot all day.",
+      },
+      {
+        question: "Can a conference room have a different carpet from the rest of the office?",
+        answer:
+          "Yes. Use tiles of the same format and similar height so the threshold stays flat, and finish the junction with an edge strip.",
+      },
+      {
+        question: "What colour carpet suits a boardroom?",
+        answer:
+          "Deeper, calmer tones such as charcoal, navy or warm greys look composed and hide wear around the table. A subtle pattern helps hide chair tracks.",
+      },
+    ],
+  },
+  {
+    id: 80,
+    slug: "office-carpet-tile-design-ideas",
+    title: "Office Carpet Tile Design Ideas That Work",
+    seoTitle: "Office Carpet Tile Design Ideas That Work | GAIA",
+    metaDescription:
+      "Office carpet tile ideas that organise space: colours for open plan, zoning with pattern, corridor layouts, herringbone planks and meeting room floors.",
+    excerpt:
+      "Six ways to make the floor part of the office design rather than an afterthought.",
+    category: "Carpet Tiles",
+    cluster: "office-design",
+    tags: ["Carpet Tiles", "Office Design", "Layouts"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-08",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/office-carpet-tile-design-ideas/hero-blue-patterned-carpet-workstations.webp",
+    coverImageAlt:
+      "Row of workstations with mesh chairs on blue patterned carpet beside sunny windows and plants",
+    ogImage:
+      "/Images/Blogs/office-carpet-tile-design-ideas/og-office-carpet-tile-design-ideas.jpg",
+    relatedProduct: {
+      name: "Carpet Tiles",
+      path: "/carpet-tiles",
+    },
+    faqs: [
+      {
+        question: "Can different carpet tiles be mixed on one office floor?",
+        answer:
+          "Yes, if they share the same format and a similar height, so the junctions stay flat. Mixing colours and patterns is one of the main advantages of carpet tiles.",
+      },
+      {
+        question: "Is grey carpet still a good choice for offices?",
+        answer:
+          "Yes, especially in a patterned or textured mid-grey, which hides wear well and works with most furniture and brand colours.",
+      },
+      {
+        question: "Are carpet planks or tiles better for an office?",
+        answer:
+          "Both work. Tiles suit large open areas; planks add direction and a crafted look in corridors and receptions. See carpet tiles vs carpet planks.",
+      },
+      {
+        question: "How do I choose carpet tiles for a whole office floor?",
+        answer:
+          "Start with the busiest routes and choose a dense, patterned mid-tone there, then pick colours for meeting rooms and focus areas. Lay sample tiles in the room's own light before ordering, because colours shift between showroom and site.",
+      },
+      {
+        question: "Can carpet tiles be used with a raised access floor?",
+        answer:
+          "Yes. Carpet tiles are the usual finish on access floors, laid offset from the panel joints so any panel can still be lifted.",
+      },
+    ],
+  },
+  {
     id: 79,
     slug: "hexagon-acoustic-panels",
     title: "Hexagon Acoustic Panels: Design, Placement and Fixing",
@@ -40,9 +143,9 @@ const BlogsData = [
     reviewedDate: "2026-12-07",
     readTime: "5 min read",
     coverImage:
-      "/Images/Blogs/hexagon-acoustic-panels/hero-pet-acoustic-panels-wall.webp",
+      "/Images/Blogs/hexagon-acoustic-panels/hero-hexagon-acoustic-wall-red-blue-grey.webp",
     coverImageAlt:
-      "Wall covered in white, grey and black hexagon acoustic panels in a gradient above a white counter",
+      "Illustration of a hexagon acoustic wall in grey with clusters of red and blue hexagons",
     ogImage:
       "/Images/Blogs/hexagon-acoustic-panels/og-hexagon-acoustic-panels.jpg",
     relatedProduct: {
@@ -100,9 +203,9 @@ const BlogsData = [
     reviewedDate: "2026-12-07",
     readTime: "5 min read",
     coverImage:
-      "/Images/Blogs/carpet-tiles-vs-laminate-flooring/hero-home-office-grey-carpet-tiles.webp",
+      "/Images/Blogs/carpet-tiles-vs-laminate-flooring/hero-home-study-carpet-tiles.webp",
     coverImageAlt:
-      "Home office with a timber desk and black chair on grey patterned carpet tiles, against a peach wall",
+      "Home study with a white desk, a green office chair and potted plants on grey carpet tiles",
     ogImage:
       "/Images/Blogs/carpet-tiles-vs-laminate-flooring/og-carpet-tiles-vs-laminate-flooring.jpg",
     relatedProduct: {

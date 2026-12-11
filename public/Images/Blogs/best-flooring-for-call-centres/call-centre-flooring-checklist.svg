@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 680" width="640" height="680" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Call centre flooring checklist</title><desc id="d">Six decisions for call centre flooring</desc>
+<rect width="640" height="680" fill="#fbf8f2"/>
+<text x="320" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#2f394a">Call centre flooring checklist</text>
+<rect x="24" y="66" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="109" r="24" fill="#a38703"/><text x="68" y="118" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">1</text>
+<text x="108" y="104" font-size="23" font-weight="700" fill="#2f394a">Map the aisles</text>
+<text x="108" y="134" font-size="20" fill="#4a5568">Find the routes that carry the most traffic</text>
+<rect x="24" y="166" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="209" r="24" fill="#a38703"/><text x="68" y="218" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">2</text>
+<text x="108" y="204" font-size="23" font-weight="700" fill="#2f394a">Resilient construction there</text>
+<text x="108" y="234" font-size="20" fill="#4a5568">Dense, low-profile tiles where wear is heaviest</text>
+<rect x="24" y="266" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="309" r="24" fill="#a38703"/><text x="68" y="318" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">3</text>
+<text x="108" y="304" font-size="23" font-weight="700" fill="#2f394a">Plan for chair castors</text>
+<text x="108" y="334" font-size="20" fill="#4a5568">Use the right castors or chair mats on carpet</text>
+<rect x="24" y="366" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="409" r="24" fill="#a38703"/><text x="68" y="418" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">4</text>
+<text x="108" y="404" font-size="23" font-weight="700" fill="#2f394a">Use colour to mark zones</text>
+<text x="108" y="434" font-size="20" fill="#4a5568">Teams, routes and break areas read at a glance</text>
+<rect x="24" y="466" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="509" r="24" fill="#a38703"/><text x="68" y="518" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">5</text>
+<text x="108" y="504" font-size="23" font-weight="700" fill="#2f394a">Keep spare tiles</text>
+<text x="108" y="534" font-size="20" fill="#4a5568">Swap worn or stained tiles from the same batch</text>
+<rect x="24" y="566" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="609" r="24" fill="#a38703"/><text x="68" y="618" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">6</text>
+<text x="108" y="604" font-size="23" font-weight="700" fill="#2f394a">Add ceiling absorption</text>
+<text x="108" y="634" font-size="20" fill="#4a5568">The floor alone cannot control voice echo</text>
+</svg>

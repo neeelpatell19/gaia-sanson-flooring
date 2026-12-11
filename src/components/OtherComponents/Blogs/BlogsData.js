@@ -18,6 +18,116 @@
 
 const BlogsData = [
   {
+    id: 83,
+    slug: "acoustic-desk-dividers",
+    title: "Acoustic Desk Dividers: Do They Work and How Tall Should They Be?",
+    seoTitle: "Acoustic Desk Dividers: Do They Work? | GAIA",
+    metaDescription:
+      "Do acoustic desk dividers reduce noise? How tall they should be, which materials work best, where to place them and what else an open office needs.",
+    excerpt:
+      "What desk screens can and cannot do for an open office, and how to specify them.",
+    category: "Acoustic Panels",
+    cluster: "office-design",
+    tags: ["Desk Dividers", "Open Office", "Acoustic Panels"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-10",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-11",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/acoustic-desk-dividers/hero-desk-layout-with-acoustic-dividers.webp",
+    coverImageAlt:
+      "Illustrated plan of facing office desks separated by green acoustic dividers on grey carpet",
+    ogImage:
+      "/Images/Blogs/acoustic-desk-dividers/og-acoustic-desk-dividers.jpg",
+    relatedProduct: {
+      name: "Acoustic PET Panels",
+      path: "/acoustic-pet-panels",
+    },
+    faqs: [
+      {
+        question: "Do desk dividers make an office soundproof?",
+        answer:
+          "No. They reduce direct speech between desks and absorb some sound, but open offices still need ceiling absorption and sensible layouts.",
+      },
+      {
+        question: "Are fabric desk screens acoustic?",
+        answer:
+          "Some are, if the core is absorbent. Ask for absorption test results rather than relying on appearance.",
+      },
+      {
+        question: "Can acoustic desk dividers carry brand colours?",
+        answer:
+          "Yes. PET dividers come in many colours, and can be printed or grooved for a feature look.",
+      },
+      {
+        question: "Are acoustic desk dividers easy to install?",
+        answer:
+          "Most are clamped or screwed to the desk edge, so they can be fitted to existing furniture without changing the layout.",
+      },
+      {
+        question: "Do desk dividers help in classrooms or libraries?",
+        answer:
+          "Yes. Absorbent screens between study carrels reduce distraction from neighbours and add absorption to the room.",
+      },
+    ],
+  },
+  {
+    id: 82,
+    slug: "best-flooring-for-call-centres",
+    title: "Best Flooring for Call Centres",
+    seoTitle: "Best Flooring for Call Centres: Quiet, Tough Floors | GAIA",
+    metaDescription:
+      "Why carpet tiles suit call centres, which construction to choose for aisles and desks, and how to plan a quiet 24-hour floor that is easy to maintain.",
+    excerpt:
+      "How to choose a floor that stays quiet and looks good under round-the-clock use.",
+    category: "Carpet Tiles",
+    cluster: "office-design",
+    tags: ["Carpet Tiles", "Call Centres", "Office"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-10",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-11",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/best-flooring-for-call-centres/hero-orange-herringbone-carpet-corridor.webp",
+    coverImageAlt:
+      "Office corridor beside glass partitions laid with grey, white and orange carpet planks in a herringbone pattern",
+    ogImage:
+      "/Images/Blogs/best-flooring-for-call-centres/og-best-flooring-for-call-centres.jpg",
+    relatedProduct: {
+      name: "Carpet Tiles",
+      path: "/carpet-tiles",
+    },
+    faqs: [
+      {
+        question: "Are carpet tiles better than vinyl for a call centre?",
+        answer:
+          "For noise, generally yes: carpet cushions footfall and chair movement, which vinyl does not. Vinyl suits wet areas such as pantries. The two are compared in carpet tiles vs vinyl flooring.",
+      },
+      {
+        question: "Can carpet tiles be replaced without stopping work?",
+        answer:
+          "Yes. A tile laid on a releasable tackifier can be lifted and replaced in minutes, so a single desk position can be fixed during a break or shift change.",
+      },
+      {
+        question: "What colour carpet hides wear best in a call centre?",
+        answer:
+          "Mid-tone, patterned or textured carpets hide soil and wear better than very light or very dark plain colours.",
+      },
+    ],
+  },
+  {
     id: 81,
     slug: "conference-room-flooring",
     title: "Conference Room Flooring: How to Choose",

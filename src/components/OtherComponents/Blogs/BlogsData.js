@@ -18,6 +18,114 @@
 
 const BlogsData = [
   {
+    id: 85,
+    slug: "carpet-tiles-for-retail-stores",
+    title: "Carpet Tiles for Retail Stores",
+    seoTitle: "Carpet Tiles for Retail Stores and Showrooms | GAIA",
+    metaDescription:
+      "Where carpet tiles work in a store, how they express a brand, how they handle footfall and how to keep a shop floor looking fresh.",
+    excerpt:
+      "How carpet tiles help a store look on-brand, feel welcoming and stay fresh between refits.",
+    category: "Carpet Tiles",
+    cluster: "hospitality-spaces",
+    tags: ["Retail", "Carpet Tiles", "Store Design"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-11",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/carpet-tiles-for-retail-stores/hero-blue-and-white-carpet-tiles-lounge.webp",
+    coverImageAlt:
+      "Lounge with grey sectional sofas and yellow cushions on blue and white checkerboard carpet tiles",
+    ogImage:
+      "/Images/Blogs/carpet-tiles-for-retail-stores/og-carpet-tiles-for-retail-stores.jpg",
+    relatedProduct: {
+      name: "Carpet Tiles",
+      path: "/carpet-tiles",
+    },
+    faqs: [
+      {
+        question: "Is carpet a good idea for a showroom?",
+        answer:
+          "In browsing and seating areas, yes: it feels comfortable, quietens the space and makes displays feel homely. Keep entrances on a hard floor.",
+      },
+      {
+        question: "Can carpet tiles show a store logo?",
+        answer:
+          "Simple logos and stripes can be cut in with contrasting tiles. Complex designs are better as rugs or wall graphics.",
+      },
+      {
+        question: "How often should store carpet be cleaned?",
+        answer:
+          "Vacuum busy routes daily and deep clean on a schedule set by footfall, often every few months.",
+      },
+      {
+        question: "Do carpet tiles stain easily in shops?",
+        answer:
+          "Solution-dyed polypropylene resists many water-based stains, and any badly stained tile can be replaced on its own. Prompt spot cleaning keeps most spills from setting.",
+      },
+      {
+        question: "Are carpet tiles suitable for car showrooms?",
+        answer:
+          "Yes, in customer lounges, consultation areas and display zones away from vehicle movement. Keep vehicle routes and service areas on a hard floor.",
+      },
+    ],
+  },
+  {
+    id: 84,
+    slug: "flooring-for-coworking-spaces",
+    title: "Flooring for Coworking Spaces: A Zone-by-Zone Guide",
+    seoTitle: "Flooring for Coworking Spaces: Zone-by-Zone Guide | GAIA",
+    metaDescription:
+      "How to floor a coworking space: carpet tiles for desks and focus areas, zoning with colour, café and event floors, cleaning and re-zoning later.",
+    excerpt:
+      "A floor plan for shared workspaces that change as fast as their members.",
+    category: "Carpet Tiles",
+    cluster: "office-design",
+    tags: ["Coworking", "Carpet Tiles", "Office Design"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-11",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/flooring-for-coworking-spaces/hero-coworking-floor-plan-zones.webp",
+    coverImageAlt:
+      "Illustrated coworking floor plan with carpeted desk, focus and meeting zones and a timber-floored café",
+    ogImage:
+      "/Images/Blogs/flooring-for-coworking-spaces/og-flooring-for-coworking-spaces.jpg",
+    relatedProduct: {
+      name: "Carpet Tiles",
+      path: "/carpet-tiles",
+    },
+    faqs: [
+      {
+        question: "Should a coworking café have carpet?",
+        answer:
+          "No. A hard, wipe-clean floor suits the café and pantry. Carpet works in the seating areas around it.",
+      },
+      {
+        question: "Can carpet tiles be moved when the layout changes?",
+        answer:
+          "Tiles laid on a releasable tackifier can be lifted and relaid, which makes re-zoning possible without a full refit.",
+      },
+      {
+        question: "What carpet colour suits a coworking space?",
+        answer:
+          "Mid-tone patterned greys or blues for main areas, with brand colours used as accents in smaller zones.",
+      },
+      {
+        question: "Do coworking spaces need acoustic panels as well as carpet?",
+        answer:
+          "Usually yes. Carpet handles footfall and chair noise; panels on walls and ceilings control echo and speech, especially in focus rooms and booths.",
+      },
+      {
+        question: "How durable are carpet tiles in a busy coworking space?",
+        answer:
+          "Dense constructions in mid-tones hold up well, and worn tiles can be replaced singly. Keep spares from the same batch for repairs and re-zoning.",
+      },
+    ],
+  },
+  {
     id: 83,
     slug: "acoustic-desk-dividers",
     title: "Acoustic Desk Dividers: Do They Work and How Tall Should They Be?",

@@ -31,7 +31,7 @@ const BlogsData = [
     tags: ["Desk Dividers", "Open Office", "Acoustic Panels"],
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
-    publishedDate: "2026-12-09",
+    publishedDate: "2026-12-11",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/acoustic-desk-dividers/hero-desk-layout-with-acoustic-dividers.webp",
@@ -85,7 +85,7 @@ const BlogsData = [
     tags: ["Carpet Tiles", "Call Centres", "Office"],
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
-    publishedDate: "2026-12-09",
+    publishedDate: "2026-12-11",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/best-flooring-for-call-centres/hero-orange-herringbone-carpet-corridor.webp",

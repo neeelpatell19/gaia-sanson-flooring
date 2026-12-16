@@ -18,6 +18,330 @@
 
 const BlogsData = [
   {
+    id: 91,
+    slug: "artificial-grass-indoors",
+    title: "Artificial Grass Indoors: Where It Works and How to Lay It",
+    seoTitle: "Artificial Grass Indoors: Where It Works | GAIA",
+    metaDescription:
+      "Where artificial grass works indoors, which pile suits indoor use, how to lay and clean it, and the areas where grass is not the right choice.",
+    excerpt:
+      "Play areas, gyms and feature corners: how to use artificial grass inside a building.",
+    category: "Artificial Grass",
+    cluster: "play-and-sport",
+    tags: ["Artificial Grass", "Indoor", "MultiTurf"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-15",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/artificial-grass-indoors/hero-indoor-play-room-grass-illustration.webp",
+    coverImageAlt:
+      "Illustrated playroom with a patch of artificial grass, soft toys and blocks on a timber floor",
+    ogImage:
+      "/Images/Blogs/artificial-grass-indoors/og-artificial-grass-indoors.jpg",
+    relatedProduct: {
+      name: "MultiTurf",
+      path: "/artificial-grass/multiturf",
+    },
+    faqs: [
+      {
+        question: "Can artificial grass go on tiles indoors?",
+        answer:
+          "Yes, if the tiles are sound and level. Fix edges and joins so the grass stays flat.",
+      },
+      {
+        question: "Does indoor artificial grass smell?",
+        answer:
+          "Not if it is kept clean and dry. Clean spills promptly and do not flood it with water.",
+      },
+      {
+        question: "Can artificial grass be used in an office?",
+        answer:
+          "Yes, in breakout areas and lounges. Use a short pile, secure the edges and keep it away from pantries.",
+      },
+      {
+        question: "Does indoor artificial grass need infill?",
+        answer:
+          "Usually not. Short indoor grass is laid without infill, which keeps it clean and easy to vacuum.",
+      },
+      {
+        question: "Can artificial grass be laid on a carpeted floor?",
+        answer:
+          "It is better on a hard, level floor. Remove old carpet so the grass lies flat and the edges can be fixed securely.",
+      },
+    ],
+  },
+  {
+    id: 90,
+    slug: "how-to-join-artificial-grass",
+    title: "How to Join Artificial Grass Without Visible Seams",
+    seoTitle: "How to Join Artificial Grass (Invisible Seams) | GAIA",
+    metaDescription:
+      "How to join two pieces of artificial grass so the seam disappears: pile direction, trimming, seaming tape, adhesive and where to place joins.",
+    excerpt:
+      "Six steps to a join that disappears into the lawn, and why joins lift when they are rushed.",
+    category: "Artificial Grass",
+    cluster: "outdoor-living",
+    tags: ["Artificial Grass", "Installation", "Seams"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-15",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/how-to-join-artificial-grass/hero-artificial-grass-seam-section-illustration.webp",
+    coverImageAlt:
+      "Cross-section illustration of two pieces of artificial grass meeting over seaming tape",
+    ogImage:
+      "/Images/Blogs/how-to-join-artificial-grass/og-how-to-join-artificial-grass.jpg",
+    relatedProduct: {
+      name: "Landscape Grass",
+      path: "/artificial-grass/landscape-grass",
+    },
+    faqs: [
+      {
+        question: "Can artificial grass be joined without glue?",
+        answer:
+          "Small areas are sometimes pinned, but tape and adhesive give the strongest, least visible join.",
+      },
+      {
+        question: "How long does artificial grass adhesive take to cure?",
+        answer:
+          "It depends on the adhesive and the weather; follow the maker's curing time before heavy use.",
+      },
+      {
+        question: "Which way should artificial grass pile face?",
+        answer:
+          "All pieces the same way, usually towards the main viewing point, such as the house or seating area.",
+      },
+      {
+        question: "Can a join be repaired if it lifts?",
+        answer:
+          "Yes. Lift the loose section, clean off old adhesive and debris, apply fresh adhesive to the tape and weight the seam until it cures.",
+      },
+      {
+        question: "Do sports pitches need different joins?",
+        answer:
+          "Pitches use the same principle with heavy-duty tape and adhesive, and line markings are planned with the joins.",
+      },
+    ],
+  },
+  {
+    id: 89,
+    slug: "carpet-tiles-on-raised-access-floor",
+    title: "Carpet Tiles on a Raised Access Floor",
+    seoTitle: "Carpet Tiles on a Raised Access Floor | GAIA",
+    metaDescription:
+      "How to lay carpet tiles on raised access floors: offsetting from panel joints, releasable adhesive, cut-outs for grommets and which tiles suit.",
+    excerpt:
+      "Why carpet tiles and access floors work well together, and the details that keep panels liftable.",
+    category: "Carpet Tiles",
+    cluster: "office-design",
+    tags: ["Carpet Tiles", "Access Floors", "Installation"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-14",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/carpet-tiles-on-raised-access-floor/hero-raised-access-floor-section-illustration.webp",
+    coverImageAlt:
+      "Cross-section illustration of a raised access floor with carpet tiles on panels, pedestals, cables beneath and one panel lifted",
+    ogImage:
+      "/Images/Blogs/carpet-tiles-on-raised-access-floor/og-carpet-tiles-on-raised-access-floor.jpg",
+    relatedProduct: {
+      name: "Carpet Tiles",
+      path: "/carpet-tiles",
+    },
+    faqs: [
+      {
+        question: "Can carpet tiles be the same size as access floor panels?",
+        answer:
+          "Panel and tile sizes often differ, which is fine. What matters is that tile seams are set off the panel joints.",
+      },
+      {
+        question: "Do carpet tiles on access floors need underlay?",
+        answer:
+          "No. The tile's backing provides the weight and stability, and the tackifier holds it in place.",
+      },
+      {
+        question: "Do carpet tiles reduce hollow noise on raised floors?",
+        answer:
+          "Yes. Carpet cushions footsteps on the panels, which otherwise can sound hollow underfoot.",
+      },
+      {
+        question: "Can carpet tiles be laid on access floors in server rooms?",
+        answer:
+          "Keep perforated airflow panels clear and follow the room's static control and fire requirements. Many server rooms use hard finishes; offices on access floors typically use carpet tiles.",
+      },
+      {
+        question: "How do engineers lift a panel under carpet tiles?",
+        answer:
+          "They peel back the tiles over the panel, lift it with a panel lifter, do the work, then replace the panel and press the tiles back into place.",
+      },
+    ],
+  },
+  {
+    id: 88,
+    slug: "carpet-tile-adhesive",
+    title: "Carpet Tile Adhesive: What to Use and How to Apply It",
+    seoTitle: "Carpet Tile Adhesive: What to Use and How to Apply | GAIA",
+    metaDescription:
+      "Which adhesive carpet tiles need, how to apply tackifier step by step, why tiles lift or move, and how to keep a floor that is easy to replace.",
+    excerpt:
+      "Why carpet tiles are held with a tackifier rather than glued, and how to apply it so tiles stay put.",
+    category: "Carpet Tiles",
+    cluster: "flooring-choices",
+    tags: ["Carpet Tiles", "Installation", "Adhesive"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-14",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/carpet-tile-adhesive/hero-carpet-tiles-stacked-for-laying.webp",
+    coverImageAlt:
+      "Grey striped carpet tiles being laid across a large floor, with loose tiles waiting to be placed",
+    ogImage:
+      "/Images/Blogs/carpet-tile-adhesive/og-carpet-tile-adhesive.jpg",
+    relatedProduct: {
+      name: "Carpet Tiles",
+      path: "/carpet-tiles",
+    },
+    faqs: [
+      {
+        question: "Can carpet tiles be laid without adhesive?",
+        answer:
+          "Small, low-traffic areas are sometimes loose-laid, but busy floors need a tackifier to stop tiles shifting.",
+      },
+      {
+        question: "How long does carpet tile adhesive take to dry?",
+        answer:
+          "Until it turns clear and tacky, which depends on temperature, humidity and how thickly it is applied. Follow the maker's open time.",
+      },
+      {
+        question: "Can new tiles be laid over old adhesive?",
+        answer:
+          "Only once old residue is removed or sealed as the adhesive maker advises, so the new tackifier grips evenly.",
+      },
+      {
+        question: "Is carpet tile adhesive safe indoors?",
+        answer:
+          "Choose a low-emission adhesive and ventilate the space during and after installation. Many green building ratings also reward low-VOC adhesives.",
+      },
+      {
+        question: "Can I use double-sided tape instead of tackifier?",
+        answer:
+          "Small areas are sometimes laid with tape or connector tabs, but busy commercial floors usually need a tackifier. Follow the tile maker's instructions for your product.",
+      },
+    ],
+  },
+  {
+    id: 87,
+    slug: "7-a-side-football-turf-size",
+    title: "7-a-Side Football Turf Size: Pitch and Total Area",
+    seoTitle: "7-a-Side Football Turf Size: Pitch and Total Area | GAIA",
+    metaDescription:
+      "7-a-side football pitch size from FA guidance, the total area to allow with run-off, goal size, and which turf, base and fencing a 7-a-side ground needs.",
+    excerpt:
+      "How big a 7-a-side pitch should be, and how much land the whole ground really needs.",
+    category: "Artificial Grass",
+    cluster: "play-and-sport",
+    tags: ["7-a-Side", "Football Turf", "Pitch Size"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-13",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/7-a-side-football-turf-size/hero-floodlit-7-a-side-pitch-illustration.webp",
+    coverImageAlt:
+      "Illustration of a floodlit 7-a-side football pitch inside perimeter netting",
+    ogImage:
+      "/Images/Blogs/7-a-side-football-turf-size/og-7-a-side-football-turf-size.jpg",
+    relatedProduct: {
+      name: "Sports Grass",
+      path: "/artificial-grass/sports-grass",
+    },
+    faqs: [
+      {
+        question: "What size goals are used for 7-a-side?",
+        answer:
+          "The FA recommends 3.66 × 1.83 m (12 × 6 ft) goals for 7v7.",
+      },
+      {
+        question: "Can a 7-a-side pitch be built on a rooftop?",
+        answer:
+          "Only if a structural engineer confirms the slab can carry the load, and the waterproofing and drainage are protected.",
+      },
+      {
+        question: "Is 30 mm or 50 mm turf better for 7-a-side?",
+        answer:
+          "The 30 mm plays firmer and faster; the 50 mm gives a fuller, more cushioned surface once filled.",
+      },
+      {
+        question: "How big is a 5-a-side pitch by comparison?",
+        answer:
+          "The FA recommends 37 × 27 m for 5v5, and the same minimum for new small-sided facilities. More on that format is in football turf for a 5-a-side pitch.",
+      },
+      {
+        question: "How many players can use a 7-a-side pitch at once?",
+        answer:
+          "Fourteen players in a match, plus substitutes. Divided into two 5-a-side pitches, it can host two games at once.",
+      },
+    ],
+  },
+  {
+    id: 86,
+    slug: "football-turf-maintenance",
+    title: "Football Turf Maintenance: A Routine That Works",
+    seoTitle: "Football Turf Maintenance: Weekly and Monthly Routine | GAIA",
+    metaDescription:
+      "A practical football turf maintenance routine: brushing, infill top-ups, cleaning, seam checks and monsoon preparation for artificial pitches in India.",
+    excerpt:
+      "The weekly and monthly tasks that keep an artificial football pitch playing well for years.",
+    category: "Artificial Grass",
+    cluster: "play-and-sport",
+    tags: ["Football Turf", "Maintenance", "Sports Grass"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-13",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/football-turf-maintenance/hero-football-pitch-goalmouth-wear-illustration.webp",
+    coverImageAlt:
+      "Illustration of a striped football pitch with worn goalmouths and a turf brush",
+    ogImage:
+      "/Images/Blogs/football-turf-maintenance/og-football-turf-maintenance.jpg",
+    relatedProduct: {
+      name: "Sports Grass",
+      path: "/artificial-grass/sports-grass",
+    },
+    faqs: [
+      {
+        question: "Does artificial football turf need watering?",
+        answer:
+          "Not to grow, but rinsing removes dust and cools the surface on hot days.",
+      },
+      {
+        question: "How often should infill be topped up?",
+        answer:
+          "Check the busiest areas weekly on a heavily used pitch and top up wherever the infill level drops.",
+      },
+      {
+        question: "Can I brush football turf with a hard broom?",
+        answer:
+          "Use a stiff synthetic brush, not a wire brush, which can damage the fibres.",
+      },
+      {
+        question: "What tools are needed for football turf maintenance?",
+        answer:
+          "A stiff synthetic brush or towed brush, a leaf blower or sweeper, spare infill and a hose for rinsing. Larger pitches may need specialist grooming equipment.",
+      },
+      {
+        question: "How long does football turf last with good maintenance?",
+        answer:
+          "It depends on use, sun and care. Regular brushing and infill top-ups keep the surface playing well and slow wear.",
+      },
+    ],
+  },
+  {
     id: 85,
     slug: "carpet-tiles-for-retail-stores",
     title: "Carpet Tiles for Retail Stores",

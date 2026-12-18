@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 580" width="640" height="580" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Acoustic ceiling options</title><desc id="d">Five acoustic ceiling options</desc>
+<rect width="640" height="580" fill="#fbf8f2"/>
+<text x="320" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#2f394a">Acoustic ceiling options</text>
+<rect x="24" y="66" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="109" r="24" fill="#a38703"/><text x="68" y="118" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">1</text>
+<text x="108" y="104" font-size="23" font-weight="700" fill="#2f394a">Acoustic tiles in a grid</text>
+<text x="108" y="134" font-size="20" fill="#4a5568">Full coverage in a new ceiling</text>
+<rect x="24" y="166" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="209" r="24" fill="#a38703"/><text x="68" y="218" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">2</text>
+<text x="108" y="204" font-size="23" font-weight="700" fill="#2f394a">Ceiling clouds</text>
+<text x="108" y="234" font-size="20" fill="#4a5568">Hung below an existing ceiling</text>
+<rect x="24" y="266" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="309" r="24" fill="#a38703"/><text x="68" y="318" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">3</text>
+<text x="108" y="304" font-size="23" font-weight="700" fill="#2f394a">Baffles</text>
+<text x="108" y="334" font-size="20" fill="#4a5568">For high or exposed ceilings</text>
+<rect x="24" y="366" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="409" r="24" fill="#a38703"/><text x="68" y="418" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">4</text>
+<text x="108" y="404" font-size="23" font-weight="700" fill="#2f394a">Open cell grid</text>
+<text x="108" y="434" font-size="20" fill="#4a5568">A modern, open look</text>
+<rect x="24" y="466" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="509" r="24" fill="#a38703"/><text x="68" y="518" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">5</text>
+<text x="108" y="504" font-size="23" font-weight="700" fill="#2f394a">PET panels on the ceiling</text>
+<text x="108" y="534" font-size="20" fill="#4a5568">Fixed directly to the soffit</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 680" width="640" height="680" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Planning an open cell ceiling</title><desc id="d">Steps for planning an open cell acoustic ceiling</desc>
+<rect width="640" height="680" fill="#fbf8f2"/>
+<text x="320" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#2f394a">Planning an open cell ceiling</text>
+<rect x="24" y="66" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="109" r="24" fill="#a38703"/><text x="68" y="118" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">1</text>
+<text x="108" y="104" font-size="23" font-weight="700" fill="#2f394a">Map the services</text>
+<text x="108" y="134" font-size="20" fill="#4a5568">Ducts, pipes and trays above</text>
+<rect x="24" y="166" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="209" r="24" fill="#a38703"/><text x="68" y="218" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">2</text>
+<text x="108" y="204" font-size="23" font-weight="700" fill="#2f394a">Choose the hanging height</text>
+<text x="108" y="234" font-size="20" fill="#4a5568">How far below the slab</text>
+<rect x="24" y="266" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="309" r="24" fill="#a38703"/><text x="68" y="318" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">3</text>
+<text x="108" y="304" font-size="23" font-weight="700" fill="#2f394a">Cell size and strip depth</text>
+<text x="108" y="334" font-size="20" fill="#4a5568">Set the look and absorption</text>
+<rect x="24" y="366" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="409" r="24" fill="#a38703"/><text x="68" y="418" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">4</text>
+<text x="108" y="404" font-size="23" font-weight="700" fill="#2f394a">Pick colours</text>
+<text x="108" y="434" font-size="20" fill="#4a5568">One tone or a pattern</text>
+<rect x="24" y="466" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="509" r="24" fill="#a38703"/><text x="68" y="518" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">5</text>
+<text x="108" y="504" font-size="23" font-weight="700" fill="#2f394a">Align with services</text>
+<text x="108" y="534" font-size="20" fill="#4a5568">Lights and sprinklers in the grid</text>
+<rect x="24" y="566" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="609" r="24" fill="#a38703"/><text x="68" y="618" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">6</text>
+<text x="108" y="604" font-size="23" font-weight="700" fill="#2f394a">Combine with walls and floor</text>
+<text x="108" y="634" font-size="20" fill="#4a5568">For a fully treated room</text>
+</svg>

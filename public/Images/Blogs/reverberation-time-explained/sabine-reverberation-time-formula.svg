@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 580" width="640" height="580" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Sabine reverberation time formula</title><desc id="d">Diagram of the Sabine reverberation time formula</desc>
+<rect width="640" height="580" fill="#fbf8f2"/>
+<text x="320" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#2f394a">Sabine reverberation time formula</text>
+<rect x="24" y="66" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="109" r="24" fill="#a38703"/><text x="68" y="118" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">1</text>
+<text x="108" y="104" font-size="23" font-weight="700" fill="#2f394a">RT = 0.161 × V ÷ A</text>
+<text x="108" y="134" font-size="20" fill="#4a5568">Reverberation time in seconds</text>
+<rect x="24" y="166" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="209" r="24" fill="#a38703"/><text x="68" y="218" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">2</text>
+<text x="108" y="204" font-size="23" font-weight="700" fill="#2f394a">V = room volume</text>
+<text x="108" y="234" font-size="20" fill="#4a5568">In cubic metres: length × width × height</text>
+<rect x="24" y="266" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="309" r="24" fill="#a38703"/><text x="68" y="318" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">3</text>
+<text x="108" y="304" font-size="23" font-weight="700" fill="#2f394a">A = total absorption</text>
+<text x="108" y="334" font-size="20" fill="#4a5568">Each surface area × its coefficient, summed</text>
+<rect x="24" y="366" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="409" r="24" fill="#a38703"/><text x="68" y="418" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">4</text>
+<text x="108" y="404" font-size="23" font-weight="700" fill="#2f394a">More volume, longer RT</text>
+<text x="108" y="434" font-size="20" fill="#4a5568">Bigger rooms ring on for longer</text>
+<rect x="24" y="466" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="509" r="24" fill="#a38703"/><text x="68" y="518" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">5</text>
+<text x="108" y="504" font-size="23" font-weight="700" fill="#2f394a">More absorption, shorter RT</text>
+<text x="108" y="534" font-size="20" fill="#4a5568">Add absorbent area to bring RT down</text>
+</svg>

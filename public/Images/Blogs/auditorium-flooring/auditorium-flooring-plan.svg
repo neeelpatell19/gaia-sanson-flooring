@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 680" width="640" height="680" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Auditorium flooring plan</title><desc id="d">Auditorium flooring plan by zone</desc>
+<rect width="640" height="680" fill="#fbf8f2"/>
+<text x="320" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#2f394a">Auditorium flooring plan</text>
+<rect x="24" y="66" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="109" r="24" fill="#a38703"/><text x="68" y="118" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">1</text>
+<text x="108" y="104" font-size="23" font-weight="700" fill="#2f394a">Aisles and seating</text>
+<text x="108" y="134" font-size="20" fill="#4a5568">Carpet tiles to quieten footsteps</text>
+<rect x="24" y="166" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="209" r="24" fill="#a38703"/><text x="68" y="218" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">2</text>
+<text x="108" y="204" font-size="23" font-weight="700" fill="#2f394a">Entrances</text>
+<text x="108" y="234" font-size="20" fill="#4a5568">Matting and a hard floor to catch grit</text>
+<rect x="24" y="266" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="309" r="24" fill="#a38703"/><text x="68" y="318" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">3</text>
+<text x="108" y="304" font-size="23" font-weight="700" fill="#2f394a">Steps and risers</text>
+<text x="108" y="334" font-size="20" fill="#4a5568">Secured carpet with visible nosings</text>
+<rect x="24" y="366" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="409" r="24" fill="#a38703"/><text x="68" y="418" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">4</text>
+<text x="108" y="404" font-size="23" font-weight="700" fill="#2f394a">The stage</text>
+<text x="108" y="434" font-size="20" fill="#4a5568">A floor chosen for performance</text>
+<rect x="24" y="466" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="509" r="24" fill="#a38703"/><text x="68" y="518" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">5</text>
+<text x="108" y="504" font-size="23" font-weight="700" fill="#2f394a">Walls and ceiling</text>
+<text x="108" y="534" font-size="20" fill="#4a5568">Absorption where sound reflects</text>
+<rect x="24" y="566" width="592" height="86" rx="12" fill="#ffffff" stroke="#d9cfb6" stroke-width="1.5"/>
+<circle cx="68" cy="609" r="24" fill="#a38703"/><text x="68" y="618" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">6</text>
+<text x="108" y="604" font-size="23" font-weight="700" fill="#2f394a">Spare tiles</text>
+<text x="108" y="634" font-size="20" fill="#4a5568">Kept back for worn aisles</text>
+</svg>

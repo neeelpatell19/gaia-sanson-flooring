@@ -32,6 +32,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-18",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-19",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/best-flooring-for-home-theatre/hero-home-theatre-tiered-seating-illustration.webp",
@@ -86,6 +92,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-18",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-19",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/carpet-tiles-on-stairs/hero-carpeted-stairs-with-nosings-illustration.webp",
@@ -140,6 +152,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-17",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-19",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/auditorium-flooring/hero-grey-carpet-tiles-in-large-hall.webp",
@@ -194,6 +212,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-17",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-19",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/how-to-install-acoustic-baffles/hero-rows-of-acoustic-baffles-illustration.webp",
@@ -248,6 +272,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-16",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-19",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/open-cell-acoustic-ceiling/hero-open-cell-ceiling-from-below-illustration.webp",
@@ -302,6 +332,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-16",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-19",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/acoustic-ceiling-vs-false-ceiling/hero-acoustic-ceiling-over-dining-hall.webp",
@@ -356,6 +392,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-15",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-16",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/artificial-grass-indoors/hero-indoor-play-room-grass-illustration.webp",
@@ -410,6 +452,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-15",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-16",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/how-to-join-artificial-grass/hero-artificial-grass-seam-section-illustration.webp",
@@ -464,6 +512,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-14",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-16",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/carpet-tiles-on-raised-access-floor/hero-raised-access-floor-section-illustration.webp",
@@ -518,6 +572,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-14",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-16",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/carpet-tile-adhesive/hero-carpet-tiles-stacked-for-laying.webp",
@@ -572,6 +632,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-13",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-16",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/7-a-side-football-turf-size/hero-floodlit-7-a-side-pitch-illustration.webp",
@@ -626,6 +692,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-13",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-16",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/football-turf-maintenance/hero-football-pitch-goalmouth-wear-illustration.webp",
@@ -680,6 +752,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-12",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-19",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/reverberation-time-explained/hero-sound-reflections-in-a-hall-illustration.webp",
@@ -734,6 +812,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-12",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-19",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/do-acoustic-panels-work/hero-acoustic-panels-absorbing-sound-illustration.webp",
@@ -788,6 +872,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-11",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-11",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/carpet-tiles-for-retail-stores/hero-blue-and-white-carpet-tiles-lounge.webp",
@@ -842,6 +932,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-11",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-11",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/flooring-for-coworking-spaces/hero-coworking-floor-plan-zones.webp",
@@ -1006,6 +1102,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-08",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-08",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/conference-room-flooring/hero-meeting-cabin-blue-acoustic-wall.webp",
@@ -1055,6 +1157,12 @@ const BlogsData = [
     author: "GAIA by Sanson Floorings",
     location: "New Delhi",
     publishedDate: "2026-12-08",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-08",
     readTime: "5 min read",
     coverImage:
       "/Images/Blogs/office-carpet-tile-design-ideas/hero-blue-patterned-carpet-workstations.webp",

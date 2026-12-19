@@ -738,126 +738,6 @@ const BlogsData = [
     ],
   },
   {
-    id: 87,
-    slug: "7-a-side-football-turf-size",
-    title: "7-a-Side Football Turf Size: Pitch and Total Area",
-    seoTitle: "7-a-Side Football Turf Size: Pitch and Total Area | GAIA",
-    metaDescription:
-      "7-a-side football pitch size from FA guidance, the total area to allow with run-off, goal size, and which turf, base and fencing a 7-a-side ground needs.",
-    excerpt:
-      "How big a 7-a-side pitch should be, and how much land the whole ground really needs.",
-    category: "Artificial Grass",
-    cluster: "play-and-sport",
-    tags: ["7-a-Side", "Football Turf", "Pitch Size"],
-    author: "GAIA by Sanson Floorings",
-    location: "New Delhi",
-    publishedDate: "2026-12-13",
-    reviewedBy: {
-      name: "Viren Jain",
-      role: "BDM, GAIA by Sanson Floorings",
-      url: "https://www.linkedin.com/in/virejain",
-    },
-    reviewedDate: "2026-12-16",
-    readTime: "5 min read",
-    coverImage:
-      "/Images/Blogs/7-a-side-football-turf-size/hero-floodlit-7-a-side-pitch-illustration.webp",
-    coverImageAlt:
-      "Illustration of a floodlit 7-a-side football pitch inside perimeter netting",
-    ogImage:
-      "/Images/Blogs/7-a-side-football-turf-size/og-7-a-side-football-turf-size.jpg",
-    relatedProduct: {
-      name: "Sports Grass",
-      path: "/artificial-grass/sports-grass",
-    },
-    faqs: [
-      {
-        question: "What size goals are used for 7-a-side?",
-        answer:
-          "The FA recommends 3.66 × 1.83 m (12 × 6 ft) goals for 7v7.",
-      },
-      {
-        question: "Can a 7-a-side pitch be built on a rooftop?",
-        answer:
-          "Only if a structural engineer confirms the slab can carry the load, and the waterproofing and drainage are protected.",
-      },
-      {
-        question: "Is 30 mm or 50 mm turf better for 7-a-side?",
-        answer:
-          "The 30 mm plays firmer and faster; the 50 mm gives a fuller, more cushioned surface once filled.",
-      },
-      {
-        question: "How big is a 5-a-side pitch by comparison?",
-        answer:
-          "The FA recommends 37 × 27 m for 5v5, and the same minimum for new small-sided facilities. More on that format is in football turf for a 5-a-side pitch.",
-      },
-      {
-        question: "How many players can use a 7-a-side pitch at once?",
-        answer:
-          "Fourteen players in a match, plus substitutes. Divided into two 5-a-side pitches, it can host two games at once.",
-      },
-    ],
-  },
-  {
-    id: 86,
-    slug: "football-turf-maintenance",
-    title: "Football Turf Maintenance: A Routine That Works",
-    seoTitle: "Football Turf Maintenance: Weekly and Monthly Routine | GAIA",
-    metaDescription:
-      "A practical football turf maintenance routine: brushing, infill top-ups, cleaning, seam checks and monsoon preparation for artificial pitches in India.",
-    excerpt:
-      "The weekly and monthly tasks that keep an artificial football pitch playing well for years.",
-    category: "Artificial Grass",
-    cluster: "play-and-sport",
-    tags: ["Football Turf", "Maintenance", "Sports Grass"],
-    author: "GAIA by Sanson Floorings",
-    location: "New Delhi",
-    publishedDate: "2026-12-13",
-    reviewedBy: {
-      name: "Viren Jain",
-      role: "BDM, GAIA by Sanson Floorings",
-      url: "https://www.linkedin.com/in/virejain",
-    },
-    reviewedDate: "2026-12-16",
-    readTime: "5 min read",
-    coverImage:
-      "/Images/Blogs/football-turf-maintenance/hero-football-pitch-goalmouth-wear-illustration.webp",
-    coverImageAlt:
-      "Illustration of a striped football pitch with worn goalmouths and a turf brush",
-    ogImage:
-      "/Images/Blogs/football-turf-maintenance/og-football-turf-maintenance.jpg",
-    relatedProduct: {
-      name: "Sports Grass",
-      path: "/artificial-grass/sports-grass",
-    },
-    faqs: [
-      {
-        question: "Does artificial football turf need watering?",
-        answer:
-          "Not to grow, but rinsing removes dust and cools the surface on hot days.",
-      },
-      {
-        question: "How often should infill be topped up?",
-        answer:
-          "Check the busiest areas weekly on a heavily used pitch and top up wherever the infill level drops.",
-      },
-      {
-        question: "Can I brush football turf with a hard broom?",
-        answer:
-          "Use a stiff synthetic brush, not a wire brush, which can damage the fibres.",
-      },
-      {
-        question: "What tools are needed for football turf maintenance?",
-        answer:
-          "A stiff synthetic brush or towed brush, a leaf blower or sweeper, spare infill and a hose for rinsing. Larger pitches may need specialist grooming equipment.",
-      },
-      {
-        question: "How long does football turf last with good maintenance?",
-        answer:
-          "It depends on use, sun and care. Regular brushing and infill top-ups keep the surface playing well and slow wear.",
-      },
-    ],
-  },
-  {
     id: 93,
     slug: "reverberation-time-explained",
     title: "Reverberation Time Explained: What RT60 Means for a Room",
@@ -1204,6 +1084,126 @@ const BlogsData = [
         question: "What colour carpet hides wear best in a call centre?",
         answer:
           "Mid-tone, patterned or textured carpets hide soil and wear better than very light or very dark plain colours.",
+      },
+    ],
+  },
+  {
+    id: 87,
+    slug: "7-a-side-football-turf-size",
+    title: "7-a-Side Football Turf Size: Pitch and Total Area",
+    seoTitle: "7-a-Side Football Turf Size: Pitch and Total Area | GAIA",
+    metaDescription:
+      "7-a-side football pitch size from FA guidance, the total area to allow with run-off, goal size, and which turf, base and fencing a 7-a-side ground needs.",
+    excerpt:
+      "How big a 7-a-side pitch should be, and how much land the whole ground really needs.",
+    category: "Artificial Grass",
+    cluster: "play-and-sport",
+    tags: ["7-a-Side", "Football Turf", "Pitch Size"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-09",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-16",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/7-a-side-football-turf-size/hero-floodlit-7-a-side-pitch-illustration.webp",
+    coverImageAlt:
+      "Illustration of a floodlit 7-a-side football pitch inside perimeter netting",
+    ogImage:
+      "/Images/Blogs/7-a-side-football-turf-size/og-7-a-side-football-turf-size.jpg",
+    relatedProduct: {
+      name: "Sports Grass",
+      path: "/artificial-grass/sports-grass",
+    },
+    faqs: [
+      {
+        question: "What size goals are used for 7-a-side?",
+        answer:
+          "The FA recommends 3.66 × 1.83 m (12 × 6 ft) goals for 7v7.",
+      },
+      {
+        question: "Can a 7-a-side pitch be built on a rooftop?",
+        answer:
+          "Only if a structural engineer confirms the slab can carry the load, and the waterproofing and drainage are protected.",
+      },
+      {
+        question: "Is 30 mm or 50 mm turf better for 7-a-side?",
+        answer:
+          "The 30 mm plays firmer and faster; the 50 mm gives a fuller, more cushioned surface once filled.",
+      },
+      {
+        question: "How big is a 5-a-side pitch by comparison?",
+        answer:
+          "The FA recommends 37 × 27 m for 5v5, and the same minimum for new small-sided facilities. More on that format is in football turf for a 5-a-side pitch.",
+      },
+      {
+        question: "How many players can use a 7-a-side pitch at once?",
+        answer:
+          "Fourteen players in a match, plus substitutes. Divided into two 5-a-side pitches, it can host two games at once.",
+      },
+    ],
+  },
+  {
+    id: 86,
+    slug: "football-turf-maintenance",
+    title: "Football Turf Maintenance: A Routine That Works",
+    seoTitle: "Football Turf Maintenance: Weekly and Monthly Routine | GAIA",
+    metaDescription:
+      "A practical football turf maintenance routine: brushing, infill top-ups, cleaning, seam checks and monsoon preparation for artificial pitches in India.",
+    excerpt:
+      "The weekly and monthly tasks that keep an artificial football pitch playing well for years.",
+    category: "Artificial Grass",
+    cluster: "play-and-sport",
+    tags: ["Football Turf", "Maintenance", "Sports Grass"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-09",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-16",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/football-turf-maintenance/hero-football-pitch-goalmouth-wear-illustration.webp",
+    coverImageAlt:
+      "Illustration of a striped football pitch with worn goalmouths and a turf brush",
+    ogImage:
+      "/Images/Blogs/football-turf-maintenance/og-football-turf-maintenance.jpg",
+    relatedProduct: {
+      name: "Sports Grass",
+      path: "/artificial-grass/sports-grass",
+    },
+    faqs: [
+      {
+        question: "Does artificial football turf need watering?",
+        answer:
+          "Not to grow, but rinsing removes dust and cools the surface on hot days.",
+      },
+      {
+        question: "How often should infill be topped up?",
+        answer:
+          "Check the busiest areas weekly on a heavily used pitch and top up wherever the infill level drops.",
+      },
+      {
+        question: "Can I brush football turf with a hard broom?",
+        answer:
+          "Use a stiff synthetic brush, not a wire brush, which can damage the fibres.",
+      },
+      {
+        question: "What tools are needed for football turf maintenance?",
+        answer:
+          "A stiff synthetic brush or towed brush, a leaf blower or sweeper, spare infill and a hose for rinsing. Larger pitches may need specialist grooming equipment.",
+      },
+      {
+        question: "How long does football turf last with good maintenance?",
+        answer:
+          "It depends on use, sun and care. Regular brushing and infill top-ups keep the surface playing well and slow wear.",
       },
     ],
   },

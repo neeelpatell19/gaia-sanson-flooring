@@ -18,6 +18,126 @@
 
 const BlogsData = [
   {
+    id: 101,
+    slug: "how-to-start-a-turf-business",
+    title: "How to Start a Turf Business: Space, Setup and Turf",
+    seoTitle: "How to Start a Turf Business in India | GAIA",
+    metaDescription:
+      "How to start a turf business: space needed, setup steps, what drives cost, which turf to choose and what keeps a booking-led turf ground running well.",
+    excerpt:
+      "The decisions that make or break a turf ground before opening day, from site to surface.",
+    category: "Artificial Grass",
+    cluster: "play-and-sport",
+    tags: ["Turf Business", "Box Cricket", "Sports Grass"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-19",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-19",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/how-to-start-a-turf-business/hero-floodlit-turf-arena-illustration.webp",
+    coverImageAlt:
+      "Illustration of a floodlit turf arena at night with netting, corner lights and cricket stumps on green artificial grass",
+    ogImage:
+      "/Images/Blogs/how-to-start-a-turf-business/og-how-to-start-a-turf-business.jpg",
+    relatedProduct: {
+      name: "Sports Grass",
+      path: "/artificial-grass/sports-grass",
+    },
+    faqs: [
+      {
+        question: "Can one turf ground host cricket and football?",
+        answer:
+          "Yes. Many grounds use football turf so the same box hosts box cricket and 5-a-side football.",
+      },
+      {
+        question: "Is a rooftop suitable for a turf ground?",
+        answer:
+          "It can be, if a structural engineer confirms the load and the waterproofing and drainage are protected.",
+      },
+      {
+        question: "How long does it take to build a turf ground?",
+        answer:
+          "It depends on base works and site conditions. The base usually takes longer than laying the turf itself.",
+      },
+      {
+        question: "Which sport earns more, box cricket or football?",
+        answer:
+          "It depends on local demand. Many owners build a surface that hosts both, so the ground can follow bookings through the year.",
+      },
+      {
+        question: "Do I need a shock pad under turf?",
+        answer:
+          "It is worth considering for busy pitches and rooftops, where it adds cushioning and consistency. See shock pads under artificial grass.",
+      },
+    ],
+  },
+  {
+    id: 100,
+    slug: "artificial-grass-vs-outdoor-tiles-for-terrace",
+    title: "Artificial Grass vs Outdoor Tiles for a Terrace",
+    seoTitle: "Artificial Grass vs Outdoor Tiles for a Terrace | GAIA",
+    metaDescription:
+      "Artificial grass or outdoor tiles for your terrace? Compared on heat, drainage, slab load, upkeep and use, with how to plan a mixed terrace.",
+    excerpt:
+      "Soft green or hard and practical: how the two most common terrace finishes compare.",
+    category: "Artificial Grass",
+    cluster: "outdoor-living",
+    tags: ["Terrace", "Landscape Grass", "Outdoor Tiles"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-19",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-19",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/artificial-grass-vs-outdoor-tiles-for-terrace/hero-terrace-grass-and-tiles-illustration.webp",
+    coverImageAlt:
+      "Illustration of a rooftop terrace with artificial grass and beanbags on one side and outdoor tiles with a grill and planter on the other",
+    ogImage:
+      "/Images/Blogs/artificial-grass-vs-outdoor-tiles-for-terrace/og-artificial-grass-vs-outdoor-tiles-for-terrace.jpg",
+    relatedProduct: {
+      name: "Landscape Grass",
+      path: "/artificial-grass/landscape-grass",
+    },
+    faqs: [
+      {
+        question: "Can artificial grass be laid over terrace tiles?",
+        answer:
+          "Yes, if the tiles are sound and the surface falls to clear drains. Keep the grass back from outlets.",
+      },
+      {
+        question: "Is artificial grass slippery on a terrace?",
+        answer:
+          "It generally gives good grip underfoot. Keep it free of algae and debris in shaded, damp corners.",
+      },
+      {
+        question: "Can I put a barbecue on artificial grass?",
+        answer:
+          "Not directly. Place grills and heaters on a tiled or paved area, well away from the grass.",
+      },
+      {
+        question: "Can grass and tiles be combined on one terrace?",
+        answer:
+          "Yes, and many of the best terraces do. Use tiles for paths and cooking areas and grass for lounging, with neat edges where they meet.",
+      },
+      {
+        question: "Which is better for children on a terrace?",
+        answer:
+          "Grass is softer for play and bare feet; shade it in summer and keep play away from parapet edges.",
+      },
+    ],
+  },
+  {
     id: 99,
     slug: "best-flooring-for-home-theatre",
     title: "Best Flooring for a Home Theatre",

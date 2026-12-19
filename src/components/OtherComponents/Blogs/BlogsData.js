@@ -18,6 +18,330 @@
 
 const BlogsData = [
   {
+    id: 99,
+    slug: "best-flooring-for-home-theatre",
+    title: "Best Flooring for a Home Theatre",
+    seoTitle: "Best Flooring for a Home Theatre | GAIA",
+    metaDescription:
+      "Why carpet is the usual home theatre floor, which colour to choose, how tiered platforms are finished and what else a home theatre needs to sound good.",
+    excerpt:
+      "How the floor helps both the picture and the sound in a home theatre.",
+    category: "Carpet Tiles",
+    cluster: "home-interiors",
+    tags: ["Home Theatre", "Carpet Tiles", "Acoustics"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-18",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/best-flooring-for-home-theatre/hero-home-theatre-tiered-seating-illustration.webp",
+    coverImageAlt:
+      "Illustration of a home theatre with a large screen, wall panels and recliners on carpeted tiered platforms",
+    ogImage:
+      "/Images/Blogs/best-flooring-for-home-theatre/og-best-flooring-for-home-theatre.jpg",
+    relatedProduct: {
+      name: "Carpet Tiles",
+      path: "/carpet-tiles",
+    },
+    faqs: [
+      {
+        question: "Is a rug enough for a home theatre?",
+        answer:
+          "A large rug between the screen and seats helps, but full carpet absorbs more sound and gives a more consistent finish, especially on platforms.",
+      },
+      {
+        question: "Should home theatre carpet be thick?",
+        answer:
+          "A dense carpet helps, but most of the acoustic work is done by wall and ceiling panels. Choose a carpet that suits the look and wears well.",
+      },
+      {
+        question: "Can carpet tiles be used on home theatre steps?",
+        answer:
+          "Yes. They can be cut and fixed to treads and risers, with a visible edge or low-level light on each step.",
+      },
+      {
+        question: "Is carpet or wooden flooring better for a home theatre?",
+        answer:
+          "Carpet, for sound. Timber reflects sound and light; if you want a timber look, use it at the edges and carpet the area between screen and seats.",
+      },
+      {
+        question: "How much do acoustic panels add to a home theatre?",
+        answer:
+          "Usually more than the floor. Panels at reflection points on the side walls, the rear wall and the ceiling control echo and make dialogue clearer.",
+      },
+    ],
+  },
+  {
+    id: 98,
+    slug: "carpet-tiles-on-stairs",
+    title: "Can You Use Carpet Tiles on Stairs?",
+    seoTitle: "Can You Use Carpet Tiles on Stairs? How to Fit Them | GAIA",
+    metaDescription:
+      "Yes, with care. How carpet tiles are fitted to steps, why nosings matter, which tiles suit stairs and when a different finish is the better choice.",
+    excerpt:
+      "How to carpet steps and platforms safely and neatly with modular tiles.",
+    category: "Carpet Tiles",
+    cluster: "flooring-choices",
+    tags: ["Carpet Tiles", "Stairs", "Installation"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-18",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/carpet-tiles-on-stairs/hero-carpeted-stairs-with-nosings-illustration.webp",
+    coverImageAlt:
+      "Illustration of a carpeted staircase with a contrasting nosing on the edge of every step",
+    ogImage:
+      "/Images/Blogs/carpet-tiles-on-stairs/og-carpet-tiles-on-stairs.jpg",
+    relatedProduct: {
+      name: "Carpet Tiles",
+      path: "/carpet-tiles",
+    },
+    faqs: [
+      {
+        question: "Are carpet tiles safe on stairs?",
+        answer:
+          "Yes, when they are firmly fixed, finished with nosings and every edge is clearly visible. Loose or curling edges are the main risk.",
+      },
+      {
+        question: "Do I need a different adhesive on stairs?",
+        answer:
+          "Usually yes. Steps need a firmer bond than flat floors; use the adhesive the tile maker recommends for stairs.",
+      },
+      {
+        question: "Can one carpet tile cover a tread and riser?",
+        answer:
+          "Tread and riser are usually covered separately, with the nosing finishing the edge between them.",
+      },
+      {
+        question: "What carpet tile pattern hides wear on steps?",
+        answer:
+          "Mid-tone patterns and textures hide the extra wear at the front of each tread better than plain light or very dark colours.",
+      },
+      {
+        question: "Can carpet tiles be used on curved steps?",
+        answer:
+          "Yes, with careful cutting. Curved and winding steps need precise templates for each tread, and the nosing must follow the curve.",
+      },
+    ],
+  },
+  {
+    id: 97,
+    slug: "auditorium-flooring",
+    title: "Auditorium Flooring: What Works and Why",
+    seoTitle: "Auditorium Flooring: The Best Floor for Halls | GAIA",
+    metaDescription:
+      "Why carpet tiles suit auditoriums, which construction to choose, how to finish steps and sloping floors, and how to plan entrances and maintenance.",
+    excerpt:
+      "A zone-by-zone guide to flooring an auditorium that stays quiet and wears well.",
+    category: "Carpet Tiles",
+    cluster: "room-acoustics",
+    tags: ["Carpet Tiles", "Auditoriums", "Halls"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-17",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/auditorium-flooring/hero-grey-carpet-tiles-in-large-hall.webp",
+    coverImageAlt:
+      "Large hall laid wall to wall with grey patterned carpet tiles, with maroon and cream panelling on the walls",
+    ogImage:
+      "/Images/Blogs/auditorium-flooring/og-auditorium-flooring.jpg",
+    relatedProduct: {
+      name: "Carpet Tiles",
+      path: "/carpet-tiles",
+    },
+    faqs: [
+      {
+        question: "Is carpet or vinyl better for an auditorium?",
+        answer:
+          "Carpet is quieter underfoot and adds absorption, which suits a room built for listening. Vinyl suits lobbies, foyers and areas with food and drink.",
+      },
+      {
+        question: "Do carpet tiles help auditorium acoustics?",
+        answer:
+          "They reduce footfall noise and add some absorption. Echo in a large hall is controlled mainly by wall and ceiling treatment.",
+      },
+      {
+        question: "Can carpet tiles be used on auditorium steps?",
+        answer:
+          "Yes, cut and fixed to treads and risers, with a nosing or edge profile on each step for safety.",
+      },
+      {
+        question: "What colour carpet suits an auditorium?",
+        answer:
+          "Mid to dark tones with a pattern or texture, which hide wear in the aisles and keep stray light from reflecting towards the stage or screen.",
+      },
+      {
+        question: "How often should auditorium carpet be replaced?",
+        answer:
+          "Replace worn aisle tiles as they stop recovering, rather than the whole floor. Keeping spares from the same batch makes these repairs invisible.",
+      },
+    ],
+  },
+  {
+    id: 96,
+    slug: "how-to-install-acoustic-baffles",
+    title: "How to Install Acoustic Baffles",
+    seoTitle: "How to Install Acoustic Baffles: Step by Step | GAIA",
+    metaDescription:
+      "How to plan and install acoustic baffles: layout, suspension, levelling, spacing and clearances for lights and sprinklers, with common mistakes to avoid.",
+    excerpt:
+      "From bare slab to straight, level rows of baffles: the steps and the checks.",
+    category: "Acoustic Panels",
+    cluster: "acoustic-panels",
+    tags: ["Acoustic Baffles", "Installation", "Acoustic Ceiling"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-17",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/how-to-install-acoustic-baffles/hero-rows-of-acoustic-baffles-illustration.webp",
+    coverImageAlt:
+      "Illustration of evenly spaced navy, gold and green acoustic baffles hanging from a ceiling slab",
+    ogImage:
+      "/Images/Blogs/how-to-install-acoustic-baffles/og-how-to-install-acoustic-baffles.jpg",
+    relatedProduct: {
+      name: "Acoustic PET Panels",
+      path: "/acoustic-pet-panels",
+    },
+    faqs: [
+      {
+        question: "How far apart should acoustic baffles be?",
+        answer:
+          "It depends on the absorption the room needs and the look you want. Closer spacing adds absorption; wider spacing looks more open.",
+      },
+      {
+        question: "Can acoustic baffles be hung from a false ceiling?",
+        answer:
+          "Only if the ceiling and its fixings can carry the load. Usually they are suspended from the slab above.",
+      },
+      {
+        question: "Can baffles be installed after the room is in use?",
+        answer:
+          "Yes, with access equipment and a little disruption, which makes them a common retrofit for loud offices, canteens and halls.",
+      },
+      {
+        question: "How high should acoustic baffles hang?",
+        answer:
+          "High enough to clear doors, equipment and headroom, and close enough to the people speaking to be effective. The height is set with the lighting design.",
+      },
+      {
+        question: "Can acoustic baffles be installed over a café or canteen?",
+        answer:
+          "Yes, and they are one of the most common fixes for noisy canteens and cafés with exposed ceilings.",
+      },
+    ],
+  },
+  {
+    id: 95,
+    slug: "open-cell-acoustic-ceiling",
+    title: "Open Cell Acoustic Ceilings: How They Work and Where to Use Them",
+    seoTitle: "Open Cell Acoustic Ceiling: How It Works | GAIA",
+    metaDescription:
+      "What an open cell acoustic ceiling is, how well it absorbs sound, how it compares with baffles and clouds, and how to plan it around services.",
+    excerpt:
+      "An open, modern ceiling that still controls echo, and how to plan one.",
+    category: "Acoustic Panels",
+    cluster: "room-acoustics",
+    tags: ["Open Cell Ceiling", "Acoustic Ceiling", "Acoustic Panels"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-16",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/open-cell-acoustic-ceiling/hero-open-cell-ceiling-from-below-illustration.webp",
+    coverImageAlt:
+      "Illustration of a green open cell ceiling grid seen from below, with lights between the cells",
+    ogImage:
+      "/Images/Blogs/open-cell-acoustic-ceiling/og-open-cell-acoustic-ceiling.jpg",
+    relatedProduct: {
+      name: "Acoustic PET Panels",
+      path: "/acoustic-pet-panels",
+    },
+    faqs: [
+      {
+        question: "Does an open cell ceiling hide services?",
+        answer:
+          "Partly. From most angles it reads as a ceiling plane, but the services above are still visible looking up, which is part of its appeal.",
+      },
+      {
+        question: "Can an open cell ceiling be in brand colours?",
+        answer:
+          "Yes. GAIA open cell ceilings come in various colours and custom layouts.",
+      },
+      {
+        question: "Is an open cell ceiling heavy?",
+        answer:
+          "No. PET acoustic material is light, which makes installation and suspension straightforward.",
+      },
+      {
+        question: "Is an open cell ceiling the same as a grid ceiling?",
+        answer:
+          "It is a type of grid ceiling, but made from absorbent strips with open cells, rather than solid tiles closing off the ceiling void.",
+      },
+      {
+        question: "Can an open cell ceiling be added to an existing office?",
+        answer:
+          "Yes. It is suspended from the slab, so it can be installed in an occupied office in stages, with access equipment and care around services.",
+      },
+    ],
+  },
+  {
+    id: 94,
+    slug: "acoustic-ceiling-vs-false-ceiling",
+    title: "Acoustic Ceiling vs False Ceiling: What Is the Difference?",
+    seoTitle: "Acoustic Ceiling vs False Ceiling: The Difference | GAIA",
+    metaDescription:
+      "A false ceiling hides services; an acoustic ceiling absorbs sound. Why rooms echo under new false ceilings and how to add absorption to one.",
+    excerpt:
+      "Why a new false ceiling can leave a room echoing, and the acoustic ceiling options that fix it.",
+    category: "Acoustic Panels",
+    cluster: "room-acoustics",
+    tags: ["Acoustic Ceiling", "False Ceiling", "Acoustic Panels"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-16",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/acoustic-ceiling-vs-false-ceiling/hero-acoustic-ceiling-over-dining-hall.webp",
+    coverImageAlt:
+      "Long dining hall with timber tables under a ceiling of white and yellow wave-shaped acoustic panels",
+    ogImage:
+      "/Images/Blogs/acoustic-ceiling-vs-false-ceiling/og-acoustic-ceiling-vs-false-ceiling.jpg",
+    relatedProduct: {
+      name: "Acoustic PET Panels",
+      path: "/acoustic-pet-panels",
+    },
+    faqs: [
+      {
+        question: "Is a gypsum false ceiling soundproof?",
+        answer:
+          "A plain gypsum ceiling does little to absorb sound in the room and is not designed to block sound between floors on its own.",
+      },
+      {
+        question: "Are acoustic ceilings expensive?",
+        answer:
+          "Costs vary with the system and area. Clouds and baffles over key zones can treat a room without replacing the whole ceiling.",
+      },
+      {
+        question: "Can acoustic clouds go under an AC ceiling?",
+        answer:
+          "Yes, if they are positioned to keep air outlets, sprinklers and lights clear, and the ceiling can carry the load.",
+      },
+      {
+        question: "Do acoustic ceilings help in classrooms?",
+        answer:
+          "Yes. Classrooms depend on speech, and an absorbent ceiling is one of the most effective ways to make teachers easier to hear.",
+      },
+      {
+        question: "Which is quicker to install, clouds or a full acoustic ceiling?",
+        answer:
+          "Clouds and baffles are usually quicker, because they treat key zones without replacing the whole ceiling.",
+      },
+    ],
+  },
+  {
     id: 91,
     slug: "artificial-grass-indoors",
     title: "Artificial Grass Indoors: Where It Works and How to Lay It",
@@ -338,6 +662,114 @@ const BlogsData = [
         question: "How long does football turf last with good maintenance?",
         answer:
           "It depends on use, sun and care. Regular brushing and infill top-ups keep the surface playing well and slow wear.",
+      },
+    ],
+  },
+  {
+    id: 93,
+    slug: "reverberation-time-explained",
+    title: "Reverberation Time Explained: What RT60 Means for a Room",
+    seoTitle: "Reverberation Time (RT60) Explained Simply | GAIA",
+    metaDescription:
+      "What reverberation time is, how the Sabine formula works, what RT60 suits classrooms, offices and halls, and how to reduce it with absorption.",
+    excerpt:
+      "The one number that tells you how echoey a room is, and how to bring it down.",
+    category: "Acoustic Panels",
+    cluster: "room-acoustics",
+    tags: ["Reverberation Time", "RT60", "Room Acoustics"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-12",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/reverberation-time-explained/hero-sound-reflections-in-a-hall-illustration.webp",
+    coverImageAlt:
+      "Illustration of a sound path bouncing many times between the walls, ceiling and floor of a hall",
+    ogImage:
+      "/Images/Blogs/reverberation-time-explained/og-reverberation-time-explained.jpg",
+    relatedProduct: {
+      name: "Acoustic PET Panels",
+      path: "/acoustic-pet-panels",
+    },
+    faqs: [
+      {
+        question: "What is the difference between echo and reverberation?",
+        answer:
+          "An echo is a distinct repeat of a sound; reverberation is the smooth tail of many reflections. In everyday speech both are called echo.",
+      },
+      {
+        question: "What is RT60?",
+        answer:
+          "The time, in seconds, for sound to fall by 60 decibels after it stops. It is the standard measure of reverberation.",
+      },
+      {
+        question: "Does carpet reduce reverberation time?",
+        answer:
+          "It adds some absorption and helps, but walls and ceilings usually need treatment too in hard, large rooms.",
+      },
+      {
+        question: "How do I lower reverberation time in a hall?",
+        answer:
+          "Add absorption on the ceiling and rear and side walls, and carpet the floor where possible. Volume is fixed, so absorption is the main lever.",
+      },
+      {
+        question: "Does furniture affect reverberation time?",
+        answer:
+          "Yes. Upholstered seats, curtains and soft furnishings add absorption, which is why empty rooms often sound much more echoey than furnished ones.",
+      },
+    ],
+  },
+  {
+    id: 92,
+    slug: "do-acoustic-panels-work",
+    title: "Do Acoustic Panels Work? What They Can and Cannot Do",
+    seoTitle: "Do Acoustic Panels Work? What They Can and Cannot Do | GAIA",
+    metaDescription:
+      "Acoustic panels reduce echo, not noise from outside. Why they sometimes seem not to work, how many a room needs and how to tell they are working.",
+    excerpt:
+      "What acoustic panels really do, why some installations disappoint, and how to make yours make a difference.",
+    category: "Acoustic Panels",
+    cluster: "room-acoustics",
+    tags: ["Acoustic Panels", "Echo", "Room Acoustics"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-12",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/do-acoustic-panels-work/hero-acoustic-panels-absorbing-sound-illustration.webp",
+    coverImageAlt:
+      "Illustration of sound waves from a speaker fading as they reach green acoustic panels on a wall",
+    ogImage:
+      "/Images/Blogs/do-acoustic-panels-work/og-do-acoustic-panels-work.jpg",
+    relatedProduct: {
+      name: "Acoustic PET Panels",
+      path: "/acoustic-pet-panels",
+    },
+    faqs: [
+      {
+        question: "Do acoustic panels block sound from neighbours?",
+        answer:
+          "No. They absorb sound inside the room. Blocking sound between rooms needs soundproofing measures.",
+      },
+      {
+        question: "Do acoustic panels work on ceilings?",
+        answer:
+          "Yes, and often best there, because the ceiling is usually the biggest free surface in a room.",
+      },
+      {
+        question: "Will acoustic panels make a room sound dead?",
+        answer:
+          "Only if far too many are used in a small room. Most rooms are under-treated, and a well-planned amount makes them sound natural and clear.",
+      },
+      {
+        question: "Do acoustic panels work for bass?",
+        answer:
+          "Thin panels fixed flat absorb mostly mid and high frequencies. Thicker panels and an air gap improve low-frequency absorption; strong bass in home studios may need dedicated bass traps.",
+      },
+      {
+        question: "Are acoustic panels worth it for a small office?",
+        answer:
+          "Usually yes. Small offices with hard finishes often echo badly, and a few well-placed panels make calls and meetings noticeably clearer.",
       },
     ],
   },

@@ -127,6 +127,10 @@
   align-items: center;
 }
 
+.BlogDetailHeroText .blog-detail-meta-row span.blog-detail-reviewer {
+  display: inline;
+}
+
 .BlogDetailHeroText .blog-detail-meta-row span + span::before {
   content: "";
   width: 4px;

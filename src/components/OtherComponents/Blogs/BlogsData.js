@@ -18,6 +18,126 @@
 
 const BlogsData = [
   {
+    id: 103,
+    slug: "stc-vs-nrc",
+    title: "STC vs NRC: Which Acoustic Rating Do You Need?",
+    seoTitle: "STC vs NRC: Which Acoustic Rating Do You Need? | GAIA",
+    metaDescription:
+      "STC rates how much sound a wall blocks; NRC rates how much a surface absorbs. Which rating answers privacy, which answers echo, and how to specify both.",
+    excerpt:
+      "Two acoustic ratings, two different jobs: blocking sound between rooms and absorbing it within them.",
+    category: "Acoustic Panels",
+    cluster: "acoustic-panels",
+    tags: ["Acoustics", "NRC", "STC"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-21",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-21",
+    readTime: "6 min read",
+    coverImage:
+      "/Images/Blogs/stc-vs-nrc/hero-wall-blocking-and-panels-absorbing-sound-illustration.webp",
+    coverImageAlt:
+      "Illustration of sound waves absorbed by blue acoustic panels on one side of a wall and blocked by the wall itself",
+    ogImage:
+      "/Images/Blogs/stc-vs-nrc/og-stc-vs-nrc.jpg",
+    relatedProduct: {
+      name: "Acoustic PET Panels",
+      path: "/acoustic-pet-panels",
+    },
+    faqs: [
+      {
+        question: "Is a higher NRC better than a higher STC?",
+        answer:
+          "Neither is better; they measure different things. NRC is for sound inside a room, STC for sound passing through its walls.",
+      },
+      {
+        question: "Do acoustic panels have an STC rating?",
+        answer:
+          "Absorptive panels are rated by NRC, because their job is to reduce reflections. Blocking sound depends on the wall they are fixed to.",
+      },
+      {
+        question: "Can I add NRC and STC together?",
+        answer:
+          "No. They are separate scales from separate tests and cannot be combined into one score.",
+      },
+      {
+        question: "What is Rw?",
+        answer:
+          "Rw is the weighted sound reduction index used in ISO standards. Like STC, it rates how much sound a partition blocks.",
+      },
+      {
+        question: "Does carpet improve STC?",
+        answer:
+          "Carpet mainly adds absorption inside a room and reduces footfall noise. Airborne isolation between rooms depends on the walls, floor slab and ceiling.",
+      },
+    ],
+  },
+  {
+    id: 102,
+    slug: "greenpro-products-for-igbc-green-buildings",
+    title: "GreenPro Products for IGBC Green Buildings",
+    seoTitle: "GreenPro Products for IGBC Green Building Projects | GAIA",
+    metaDescription:
+      "How GreenPro certified products earn points on IGBC-rated projects, which GAIA products are certified, and what documents a submission needs.",
+    excerpt:
+      "How certified interior products turn into documented green building credits.",
+    category: "Sustainability",
+    cluster: "sustainable-interiors",
+    tags: ["GreenPro", "IGBC", "Sustainability"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-21",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-21",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/greenpro-products-for-igbc-green-buildings/hero-green-panels-and-carpet-tiles-illustration.webp",
+    coverImageAlt:
+      "Illustration of green acoustic wall panels above a floor of carpet tiles, with a large leaf symbol",
+    ogImage:
+      "/Images/Blogs/greenpro-products-for-igbc-green-buildings/og-greenpro-products-for-igbc-green-buildings.jpg",
+    relatedProduct: {
+      name: "Acoustic PET Panels",
+      path: "/acoustic-pet-panels",
+    },
+    faqs: [
+      {
+        question: "Is GreenPro part of IGBC?",
+        answer:
+          "Both sit within the CII ecosystem. GreenPro certifies products; IGBC rating systems recognise GreenPro-certified products in their credits.",
+      },
+      {
+        question: "How many points can GreenPro products earn?",
+        answer:
+          "It depends on the rating system and version. Some IGBC systems award a point for every two certified products in a credit, with innovation recognition for more than five.",
+      },
+      {
+        question: "Are GAIA's GreenPro certificates current?",
+        answer:
+          "Yes. They are valid until December 2027 and issued to Sanson Floorings LLP for its Hyderabad, Telangana plant.",
+      },
+      {
+        question: "Do acoustic panels count towards green building points?",
+        answer:
+          "They can, where they hold an ecolabel such as GreenPro and the rating system rewards certified or recycled-content products.",
+      },
+      {
+        question: "Is GreenPro accepted outside IGBC ratings?",
+        answer:
+          "GreenPro is India's Type 1 ecolabel, and other rating systems and specifiers may accept it; check the requirements of the system you are using.",
+      },
+    ],
+  },
+  {
     id: 101,
     slug: "how-to-start-a-turf-business",
     title: "How to Start a Turf Business: Space, Setup and Turf",

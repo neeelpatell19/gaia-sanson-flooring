@@ -18,6 +18,226 @@
 
 const BlogsData = [
   {
+    id: 107,
+    slug: "carpet-tile-manufacturers-in-india",
+    title: "Carpet Tile Manufacturers in India: What to Check Before You Order",
+    seoTitle: "Carpet Tile Manufacturers in India: What to Check | GAIA",
+    metaDescription:
+      "What to check before ordering from a carpet tile manufacturer in India: construction, certificates in its own name, batch matching, formats and project support.",
+    excerpt:
+      "The checks that separate a carpet tile manufacturer from a reseller, with GAIA's own specifications and certificates.",
+    category: "Carpet Tiles",
+    cluster: "flooring-choices",
+    tags: ["Carpet Tiles", "Manufacturing", "GreenPro"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-23",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-23",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/carpet-tile-manufacturers-in-india/hero-carpet-tile-floor-with-lifted-tile-illustration.webp",
+    coverImageAlt:
+      "Illustration of a grey carpet tile floor in perspective with one gold tile lifted out of place",
+    ogImage:
+      "/Images/Blogs/carpet-tile-manufacturers-in-india/og-carpet-tile-manufacturers-in-india.jpg",
+    relatedProduct: {
+      name: "Carpet Tiles",
+      path: "/carpet-tiles",
+    },
+    faqs: [
+      {
+        question: "Are carpet tiles made in India as good as imported ones?",
+        answer:
+          "Quality depends on construction, materials and testing, not the country of origin. Compare specifications and certificates for the exact product.",
+      },
+      {
+        question: "How can I check a GreenPro claim?",
+        answer:
+          "Search the CII GreenPro directory for the manufacturer's name and confirm that the certified product matches the one quoted.",
+      },
+      {
+        question: "Why should I keep spare carpet tiles?",
+        answer:
+          "Spares from the same batch let you replace damaged tiles later without a visible colour difference.",
+      },
+      {
+        question: "What is the difference between a carpet tile and a carpet plank?",
+        answer:
+          "Only the shape. GAIA tiles are 50 × 50 cm squares; planks are 25 × 100 cm and allow herringbone layouts.",
+      },
+    ],
+  },
+  {
+    id: 106,
+    slug: "best-flooring-for-libraries",
+    title: "Best Flooring for Libraries: Reading Rooms, Stacks and Study Areas",
+    seoTitle: "Best Flooring for Libraries: Zone by Zone | GAIA",
+    metaDescription:
+      "Library flooring by zone: carpet tiles for reading rooms, stacks and study areas, hard floors at entrances and cafés, and planning for shelving loads.",
+    excerpt:
+      "Quiet floors for reading, durable floors for trolleys and the right finish in every library zone.",
+    category: "Carpet Tiles",
+    cluster: "flooring-choices",
+    tags: ["Carpet Tiles", "Libraries", "Acoustics"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-23",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-23",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/best-flooring-for-libraries/hero-library-stacks-and-reading-table-illustration.webp",
+    coverImageAlt:
+      "Illustration of library bookshelves filled with colourful books behind a long reading table with lamps on a carpeted floor",
+    ogImage:
+      "/Images/Blogs/best-flooring-for-libraries/og-best-flooring-for-libraries.jpg",
+    relatedProduct: {
+      name: "Carpet Tiles",
+      path: "/carpet-tiles",
+    },
+    faqs: [
+      {
+        question: "Is carpet hygienic for a library?",
+        answer:
+          "Yes, with regular vacuuming and periodic deep cleaning. Carpet tiles also allow stained tiles to be replaced individually.",
+      },
+      {
+        question: "Can book trolleys run on carpet tiles?",
+        answer:
+          "Yes, on a low, dense loop pile. Avoid high, soft piles in aisles where trolleys run daily.",
+      },
+      {
+        question: "Should shelving sit on top of carpet tiles?",
+        answer:
+          "Standard shelving often does. Compact mobile shelving runs on rails fixed to the slab; follow its maker's floor details.",
+      },
+      {
+        question: "What colour carpet suits a reading room?",
+        answer:
+          "Muted, mid-tone colours with some texture or pattern, which keep the room calm and hide wear.",
+      },
+    ],
+  },
+  {
+    id: 105,
+    slug: "how-pet-acoustic-panels-are-made",
+    title: "How PET Acoustic Panels Are Made: From Recycled Fibre to Finished Sheet",
+    seoTitle: "How PET Acoustic Panels Are Made: Step by Step | GAIA",
+    metaDescription:
+      "How PET acoustic panels are manufactured in India: recycled polyester fibre, carding, thermal bonding and pressing, plus what to ask a PET panel manufacturer.",
+    excerpt:
+      "The manufacturing steps behind a PET acoustic panel, and the questions they raise for buyers.",
+    category: "Acoustic Panels",
+    cluster: "acoustic-panels",
+    tags: ["PET Panels", "Manufacturing", "GreenPro"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-22",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-22",
+    readTime: "6 min read",
+    coverImage:
+      "/Images/Blogs/how-pet-acoustic-panels-are-made/hero-polyester-fibre-and-pet-panel-sheets-illustration.webp",
+    coverImageAlt:
+      "Illustration of loose white polyester fibre beside a stack of coloured PET acoustic panel sheets",
+    ogImage:
+      "/Images/Blogs/how-pet-acoustic-panels-are-made/og-how-pet-acoustic-panels-are-made.jpg",
+    relatedProduct: {
+      name: "Acoustic PET Panels",
+      path: "/acoustic-pet-panels",
+    },
+    faqs: [
+      {
+        question: "Are PET acoustic panels made with glue?",
+        answer:
+          "Usually not. A low-melt polyester binder fibre bonds the panel with heat, so no separate adhesive is needed.",
+      },
+      {
+        question: "Are recycled PET panels as good as virgin ones?",
+        answer:
+          "Absorption depends on fibre structure, thickness and density, not on whether the polyester was recycled.",
+      },
+      {
+        question: "Can PET panels be recycled again?",
+        answer:
+          "Because the fibre and binder are both polyester, the panel is a single-polymer product, which makes recycling simpler where facilities exist.",
+      },
+      {
+        question: "Does a grooved panel absorb less sound?",
+        answer:
+          "Not significantly. Grooves are cut into the surface after manufacture, and the acoustic core is unchanged.",
+      },
+    ],
+  },
+  {
+    id: 104,
+    slug: "atrium-and-lobby-acoustics",
+    title: "Atrium and Lobby Acoustics: How to Quieten a Tall, Hard Space",
+    seoTitle: "Atrium and Lobby Acoustics: Quietening Tall Spaces | GAIA",
+    metaDescription:
+      "Why atriums and lobbies get loud, and where baffles, wall panels and carpet go to calm a tall, hard space without spoiling the design.",
+    excerpt:
+      "Where to place absorption in double-height lobbies: overhead, on upper walls and under seating.",
+    category: "Acoustic Panels",
+    cluster: "room-acoustics",
+    tags: ["Acoustics", "Baffles", "Hospitality"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-22",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-22",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/atrium-and-lobby-acoustics/hero-double-height-lobby-with-baffles-illustration.webp",
+    coverImageAlt:
+      "Illustration of a double-height glazed lobby with rows of gold acoustic baffles hanging under the roof and sofas on a carpeted area",
+    ogImage:
+      "/Images/Blogs/atrium-and-lobby-acoustics/og-atrium-and-lobby-acoustics.jpg",
+    relatedProduct: {
+      name: "Acoustic PET Panels",
+      path: "/acoustic-pet-panels",
+    },
+    faqs: [
+      {
+        question: "Can a glass atrium be treated?",
+        answer:
+          "Yes. Leave the glass clear and place absorption on the ceiling, solid walls, balcony fronts and floor.",
+      },
+      {
+        question: "Do plants and furniture help?",
+        answer:
+          "Upholstered seating and rugs help a little. Plants scatter sound but absorb little, so they cannot replace treatment.",
+      },
+      {
+        question: "Will baffles block skylights?",
+        answer:
+          "Baffles hung edge-on let daylight pass between the blades. Spacing can be set to suit the roof.",
+      },
+      {
+        question: "Is carpet practical at a hotel entrance?",
+        answer:
+          "Use entrance matting and stone or tile at the door, then carpet beyond the first few metres where grit is no longer carried in.",
+      },
+    ],
+  },
+  {
     id: 103,
     slug: "stc-vs-nrc",
     title: "STC vs NRC: Which Acoustic Rating Do You Need?",

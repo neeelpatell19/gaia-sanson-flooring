@@ -18,6 +18,116 @@
 
 const BlogsData = [
   {
+    id: 109,
+    slug: "broadloom-carpet-manufacturers-in-india",
+    title: "Broadloom Carpet Manufacturers in India: How to Choose One",
+    seoTitle: "Broadloom Carpet Manufacturer in India: How to Choose | GAIA",
+    metaDescription:
+      "How to choose a broadloom carpet manufacturer in India: in-house tufting, custom fibre, pile, backing and colour, sample approval and the questions to ask.",
+    excerpt:
+      "What separates a broadloom manufacturer from a trader, and how a made-to-order carpet goes from brief to floor.",
+    category: "Broadloom Carpets",
+    cluster: "hospitality-spaces",
+    tags: ["Broadloom", "Manufacturing", "Carpet"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-24",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-24",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/broadloom-carpet-manufacturers-in-india/hero-made-to-order-broadloom-rolls-illustration.webp",
+    coverImageAlt:
+      "Illustration of carpet rolls in custom colours stacked beside a navy carpet length with a gold medallion and a colour swatch board",
+    ogImage:
+      "/Images/Blogs/broadloom-carpet-manufacturers-in-india/og-broadloom-carpet-manufacturers-in-india.jpg",
+    relatedProduct: {
+      name: "Broadloom Carpets",
+      path: "/broadloom-carpets",
+    },
+    faqs: [
+      {
+        question: "Is broadloom carpet made to order?",
+        answer:
+          "GAIA broadloom is. Fibre, pile, backing, colour and pattern are set for each project and approved on a sample first.",
+      },
+      {
+        question: "Can a logo be woven into broadloom carpet?",
+        answer:
+          "In tufted broadloom, a logo is tufted into the design rather than woven. GAIA can include logos where the design allows.",
+      },
+      {
+        question: "What is the difference between cut pile and loop pile?",
+        answer:
+          "Loop pile leaves the yarn loops intact for a firm, textured surface; cut pile cuts them for a softer, plusher feel.",
+      },
+      {
+        question: "Does GAIA also make carpet tiles?",
+        answer:
+          "Yes. GAIA manufactures carpet tiles and planks as well as broadloom, so both can be specified from one supplier.",
+      },
+    ],
+  },
+  {
+    id: 108,
+    slug: "how-broadloom-carpet-is-installed",
+    title: "How Broadloom Carpet Is Installed: Stretch-In, Glue-Down and Double Glue-Down",
+    seoTitle: "How Broadloom Carpet Is Installed: Methods and Steps | GAIA",
+    metaDescription:
+      "How broadloom carpet is installed: stretch-in, glue-down and double glue-down, floor preparation, seam planning and what to check at handover.",
+    excerpt:
+      "The three installation methods for fitted carpet, step by step, and the checks that prevent ripples.",
+    category: "Broadloom Carpets",
+    cluster: "flooring-choices",
+    tags: ["Broadloom", "Installation", "Carpet"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-24",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-24",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/how-broadloom-carpet-is-installed/hero-broadloom-roll-being-laid-illustration.webp",
+    coverImageAlt:
+      "Illustration of a purple broadloom carpet being unrolled across a room floor",
+    ogImage:
+      "/Images/Blogs/how-broadloom-carpet-is-installed/og-how-broadloom-carpet-is-installed.jpg",
+    relatedProduct: {
+      name: "Broadloom Carpets",
+      path: "/broadloom-carpets",
+    },
+    faqs: [
+      {
+        question: "Why does fitted carpet ripple?",
+        answer:
+          "Usually because it was not stretched enough with a power stretcher, or because the room's humidity changed a great deal after laying.",
+      },
+      {
+        question: "Can broadloom be laid on stairs?",
+        answer:
+          "Yes. Stairs are usually fitted with gripper strips on each tread and riser, or glued, with careful attention to the nosing.",
+      },
+      {
+        question: "How long before furniture can go back?",
+        answer:
+          "Stretch-in carpet can take furniture straight away. Glue-down carpet needs the adhesive to cure first; follow the adhesive maker's time.",
+      },
+      {
+        question: "Should seams be visible?",
+        answer:
+          "A well-made seam is hard to spot from standing height, though some joins can show under strong side light.",
+      },
+    ],
+  },
+  {
     id: 107,
     slug: "carpet-tile-manufacturers-in-india",
     title: "Carpet Tile Manufacturers in India: What to Check Before You Order",

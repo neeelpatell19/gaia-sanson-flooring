@@ -18,6 +18,116 @@
 
 const BlogsData = [
   {
+    id: 111,
+    slug: "artificial-grass-manufacturers-in-india",
+    title: "Artificial Grass Manufacturers in India: How to Judge a Supplier",
+    seoTitle: "Artificial Grass Manufacturer in India: Judge a Supplier | GAIA",
+    metaDescription:
+      "How to judge an artificial grass manufacturer in India: made-in-India turf, separate lawn, sports and court ranges, UV-tested yarn and sports turf standards.",
+    excerpt:
+      "What to ask a turf supplier about origin, range, yarn and testing before you buy for a lawn, arena or court.",
+    category: "Artificial Grass",
+    cluster: "play-and-sport",
+    tags: ["Artificial Grass", "Manufacturing", "Sports Turf"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-26",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-26",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/artificial-grass-manufacturers-in-india/hero-turf-for-pitch-court-and-lawn-illustration.webp",
+    coverImageAlt:
+      "Illustration seen from above of a striped football pitch, a light green court, a landscaped lawn, turf rolls and three turf samples of different pile heights",
+    ogImage:
+      "/Images/Blogs/artificial-grass-manufacturers-in-india/og-artificial-grass-manufacturers-in-india.jpg",
+    relatedProduct: {
+      name: "Artificial Grass",
+      path: "/artificial-grass",
+    },
+    faqs: [
+      {
+        question: "Does GAIA manufacture artificial grass in India?",
+        answer:
+          "Yes. GAIA artificial grass and MultiTurf are manufactured in India, at its unit near Hyderabad, Telangana.",
+      },
+      {
+        question: "Which GAIA turf is best for a football arena?",
+        answer:
+          "Sports Grass football turf, at 30 mm for a firmer, faster game or 50 mm for a softer, more natural feel.",
+      },
+      {
+        question: "What pile heights does GAIA Landscape Grass come in?",
+        answer:
+          "Nine, starting at 20 mm and rising in 5 mm steps to 60 mm.",
+      },
+      {
+        question: "Is GAIA turf suitable for multi-sport courts?",
+        answer:
+          "Yes. MultiTurf, at 10 or 15 mm, is made for courts, play areas and indoor sports rooms.",
+      },
+    ],
+  },
+  {
+    id: 110,
+    slug: "cricket-practice-net-turf",
+    title: "Cricket Practice Net Turf: Pitch Strips, Run-Ups and Surrounds",
+    seoTitle: "Cricket Practice Net Turf: Pitches and Run-Ups | GAIA",
+    metaDescription:
+      "Which surfaces cricket practice nets need: a pitch strip matched to the ball, hard-wearing turf for run-ups and surrounds, a sound base and safe netting.",
+    excerpt:
+      "Matching the pitch strip to the ball and the turf to the run-up in cricket practice nets.",
+    category: "Artificial Grass",
+    cluster: "play-and-sport",
+    tags: ["Cricket", "Sports Turf", "Sports"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-26",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-26",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/cricket-practice-net-turf/hero-floodlit-cricket-practice-lanes-illustration.webp",
+    coverImageAlt:
+      "Illustration of two floodlit cricket practice lanes at night, with pitch strips, stumps and netting over green turf",
+    ogImage:
+      "/Images/Blogs/cricket-practice-net-turf/og-cricket-practice-net-turf.jpg",
+    relatedProduct: {
+      name: "Sports Grass",
+      path: "/artificial-grass/sports-grass",
+    },
+    faqs: [
+      {
+        question: "Can a leather ball be used on ordinary artificial grass?",
+        answer:
+          "Not for serious practice. Leather-ball nets need a purpose-made non-turf pitch system for consistent bounce.",
+      },
+      {
+        question: "Can practice nets be built on a rooftop?",
+        answer:
+          "Yes, once an engineer has checked the roof can carry the load, and as long as the roof membrane and outlets stay protected.",
+      },
+      {
+        question: "Which turf suits tennis-ball cricket?",
+        answer:
+          "A firm, short sports turf. For tennis-ball nets, GAIA 30 mm football turf gives the firm, quick bounce batters practise against.",
+      },
+      {
+        question: "Do synthetic nets need watering?",
+        answer:
+          "No. They need brushing, infill top-ups and debris removal rather than watering.",
+      },
+    ],
+  },
+  {
     id: 109,
     slug: "broadloom-carpet-manufacturers-in-india",
     title: "Broadloom Carpet Manufacturers in India: How to Choose One",

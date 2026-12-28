@@ -18,6 +18,116 @@
 
 const BlogsData = [
   {
+    id: 113,
+    slug: "bulk-carpet-tiles-for-office-campuses",
+    title: "Bulk Carpet Tiles for IT Parks and Office Campuses",
+    seoTitle: "Bulk Carpet Tiles for IT Parks in India | GAIA",
+    metaDescription:
+      "Buying carpet tiles in bulk for an IT park or office campus: one manufacturer, batch planning, phased delivery, site storage, spares and GreenPro tender papers.",
+    excerpt:
+      "How to plan batches, deliveries, storage and spares when one carpet tile order covers several floors and towers.",
+    category: "Carpet Tiles",
+    cluster: "office-design",
+    tags: ["Carpet Tiles", "Office", "Procurement"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-28",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-28",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/bulk-carpet-tiles-for-office-campuses/hero-campus-towers-and-carpet-tile-pallets-illustration.webp",
+    coverImageAlt:
+      "Illustration of two office towers beside three pallets of carpet tile cartons and a floor plan laid in three colour zones of square tiles",
+    ogImage:
+      "/Images/Blogs/bulk-carpet-tiles-for-office-campuses/og-bulk-carpet-tiles-for-office-campuses.jpg",
+    relatedProduct: {
+      name: "Carpet Tiles",
+      path: "/carpet-tiles",
+    },
+    faqs: [
+      {
+        question: "Can GAIA supply carpet tiles for a multi-building campus?",
+        answer:
+          "Yes. GAIA manufactures carpet tiles in India, and supply for a phased fit-out can be discussed floor by floor.",
+      },
+      {
+        question: "Are GAIA carpet tiles GreenPro certified?",
+        answer:
+          "Yes. GAIA's bitumen-backed nylon and PP carpet tiles and planks carry the CII GreenPro ecolabel.",
+      },
+      {
+        question: "What sizes do GAIA carpet tiles come in?",
+        answer:
+          "Tiles are 50 × 50 cm and planks are 25 × 100 cm.",
+      },
+      {
+        question: "How do we avoid shade differences between floors?",
+        answer:
+          "Plan which floors come from which production batch, put batch changes at walls or cores, and keep spares from every batch.",
+      },
+    ],
+  },
+  {
+    id: 112,
+    slug: "office-cabin-and-phone-booth-acoustics",
+    title: "Office Cabin and Phone Booth Acoustics: Privacy and Clear Calls",
+    seoTitle: "Office Cabin and Phone Booth Acoustics | GAIA",
+    metaDescription:
+      "Why cabins leak speech and sound boxy on calls, how to seal and line them, and how phone booths are rated for speech level reduction.",
+    excerpt:
+      "Sealing cabins for privacy, lining them for clear calls, and reading phone booth ratings.",
+    category: "Acoustic Panels",
+    cluster: "office-design",
+    tags: ["Office", "Acoustics", "Privacy"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-28",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-28",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/office-cabin-and-phone-booth-acoustics/hero-glass-cabin-and-phone-booth-illustration.webp",
+    coverImageAlt:
+      "Illustration of a glass-fronted office cabin with a desk beside a freestanding phone booth on a grey carpeted floor",
+    ogImage:
+      "/Images/Blogs/office-cabin-and-phone-booth-acoustics/og-office-cabin-and-phone-booth-acoustics.jpg",
+    relatedProduct: {
+      name: "Acoustic PET Panels",
+      path: "/acoustic-pet-panels",
+    },
+    faqs: [
+      {
+        question: "Will acoustic panels stop people hearing my cabin?",
+        answer:
+          "No. Panels absorb sound inside the room. Privacy comes from sealed walls, doors, glazing and the ceiling void.",
+      },
+      {
+        question: "What is the most common leak in a cabin?",
+        answer:
+          "Often the door: a gap underneath or around it lets speech straight out. Seals are an inexpensive fix.",
+      },
+      {
+        question: "Do glass cabins need panels?",
+        answer:
+          "Usually, yes. Glass reflects sound strongly, so the solid walls and ceiling need absorption to compensate.",
+      },
+      {
+        question: "What booth class should an office choose?",
+        answer:
+          "For private calls, a higher class such as A or B gives more privacy. Match the class to how confidential the calls are.",
+      },
+    ],
+  },
+  {
     id: 111,
     slug: "artificial-grass-manufacturers-in-india",
     title: "Artificial Grass Manufacturers in India: How to Judge a Supplier",

@@ -18,6 +18,116 @@
 
 const BlogsData = [
   {
+    id: 115,
+    slug: "acoustic-panel-price-in-india",
+    title: "Acoustic Panel Price in India: What Drives the Cost",
+    seoTitle: "Acoustic Panel Price in India: What Drives the Cost | GAIA",
+    metaDescription:
+      "What sets the price of a PET acoustic panel project in India: coverage, mounting, thickness, finish, sheet yield and installation, and how to compare quotes.",
+    excerpt:
+      "Why acoustic panel quotes vary so much, and how to compare them on the same basis before you buy.",
+    category: "Acoustic Panels",
+    cluster: "acoustic-panels",
+    tags: ["Acoustic Panels", "PET Panels", "Pricing"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-29",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-29",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/acoustic-panel-price-in-india/hero-pet-panel-wall-with-dimensions-illustration.webp",
+    coverImageAlt:
+      "Illustration of a wall lined with grooved PET acoustic panels in terracotta, blue, sage and sand, with dimension lines marking its width and height",
+    ogImage:
+      "/Images/Blogs/acoustic-panel-price-in-india/og-acoustic-panel-price-in-india.jpg",
+    relatedProduct: {
+      name: "Acoustic PET Panels",
+      path: "/acoustic-pet-panels",
+    },
+    faqs: [
+      {
+        question: "Why do acoustic panel quotes vary so much?",
+        answer:
+          "Because suppliers quote different things: per sheet or per installed area, with or without battens, fixings and labour.",
+      },
+      {
+        question: "Is a thicker PET panel always better value?",
+        answer:
+          "Not usually. Mounting a panel on battens with an air gap often adds more absorption for less money than a thicker sheet.",
+      },
+      {
+        question: "How big is one GAIA PET panel sheet?",
+        answer:
+          "Each sheet is 1220 × 2440 mm, just under 3 m² or about 32 sq ft.",
+      },
+      {
+        question: "Are GAIA PET acoustic panels GreenPro certified?",
+        answer:
+          "Yes. Every thickness GAIA makes, from 9 mm up to 24 mm, carries the CII GreenPro ecolabel.",
+      },
+    ],
+  },
+  {
+    id: 114,
+    slug: "wall-to-wall-carpet-for-homes",
+    title: "Wall-to-Wall Carpet for Homes: Which Rooms, Fibres and Care",
+    seoTitle: "Wall-to-Wall Carpet for Homes: Rooms, Fibres, Care | GAIA",
+    metaDescription:
+      "Which rooms suit wall-to-wall carpet at home, cut or loop pile, nylon or polypropylene, how fitted carpet is laid and how to look after it in India.",
+    excerpt:
+      "Where fitted carpet works at home, how to choose it and how to care for it through Indian seasons.",
+    category: "Broadloom Carpets",
+    cluster: "home-interiors",
+    tags: ["Broadloom", "Home", "Carpet"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-29",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-29",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/wall-to-wall-carpet-for-homes/hero-carpeted-bedroom-illustration.webp",
+    coverImageAlt:
+      "Illustration of a bedroom with a bed, bedside table and window, and beige carpet laid from wall to wall",
+    ogImage:
+      "/Images/Blogs/wall-to-wall-carpet-for-homes/og-wall-to-wall-carpet-for-homes.jpg",
+    relatedProduct: {
+      name: "Broadloom Carpets",
+      path: "/broadloom-carpets",
+    },
+    faqs: [
+      {
+        question: "Can wall-to-wall carpet go over existing tiles?",
+        answer:
+          "Usually, if the tiles are sound, level and dry. Loose or hollow tiles should be fixed first.",
+      },
+      {
+        question: "Is fitted carpet suitable for children's rooms?",
+        answer:
+          "It is soft for play, but spills are frequent. Carpet tiles are easier to replace in a child's room.",
+      },
+      {
+        question: "Can I have a custom colour?",
+        answer:
+          "Yes. Each GAIA broadloom order is produced for the project, so you choose the colour, texture and pattern.",
+      },
+      {
+        question: "Does carpet make a room quieter?",
+        answer:
+          "Yes. It absorbs reflections and footfall noise, which makes a room sound calmer and quieter for people downstairs.",
+      },
+    ],
+  },
+  {
     id: 113,
     slug: "bulk-carpet-tiles-for-office-campuses",
     title: "Bulk Carpet Tiles for IT Parks and Office Campuses",

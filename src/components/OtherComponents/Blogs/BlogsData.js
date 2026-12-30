@@ -18,6 +18,116 @@
 
 const BlogsData = [
   {
+    id: 117,
+    slug: "carpet-price-in-india",
+    title: "Carpet Price in India: What Sets the Cost of Wall-to-Wall Carpet",
+    seoTitle: "Carpet Price in India: What Sets the Cost | GAIA",
+    metaDescription:
+      "What decides carpet price in India: fibre, yarn weight, design, the quantity you really order and installation, plus how to read a broadloom carpet quote.",
+    excerpt:
+      "The five things behind a wall-to-wall carpet price, and the lines every quote should show.",
+    category: "Broadloom Carpets",
+    cluster: "hospitality-spaces",
+    tags: ["Broadloom", "Carpet", "Pricing"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-30",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-30",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/carpet-price-in-india/hero-carpet-plan-tape-and-swatch-fan-illustration.webp",
+    coverImageAlt:
+      "Illustration of a burgundy wall-to-wall carpet seen from above with a dashed seam line, a tape measure along one edge and a fan of carpet colour swatches",
+    ogImage:
+      "/Images/Blogs/carpet-price-in-india/og-carpet-price-in-india.jpg",
+    relatedProduct: {
+      name: "Broadloom Carpets",
+      path: "/broadloom-carpets",
+    },
+    faqs: [
+      {
+        question: "What decides the price of wall-to-wall carpet?",
+        answer:
+          "Mainly the fibre, the yarn weight per square metre, the design, the quantity including seams and spare, and the installation.",
+      },
+      {
+        question: "Is nylon carpet worth the extra cost?",
+        answer:
+          "In heavy-traffic spaces such as hotel corridors and offices, usually yes. In bedrooms, polypropylene is often enough.",
+      },
+      {
+        question: "Why is the quantity higher than my room area?",
+        answer:
+          "Carpet rolls come in fixed widths, so seams, wall cut-offs, pattern matching and a little spare add to the order.",
+      },
+      {
+        question: "Can GAIA make a carpet with our logo?",
+        answer:
+          "Yes. Logos can be built into a made-to-order GAIA broadloom design and are confirmed at sampling.",
+      },
+    ],
+  },
+  {
+    id: 116,
+    slug: "carpet-tiles-for-exhibition-stalls",
+    title: "Carpet Tiles for Exhibition Stalls: Layout, Fixing and Reuse",
+    seoTitle: "Carpet Tiles for Exhibition Stalls | GAIA",
+    metaDescription:
+      "Why carpet tiles suit trade fair stalls, how venues allow them to be fixed, how to plan a branded floor and how to reuse tiles at the next show.",
+    excerpt:
+      "Fast-to-lay, brand-coloured stall floors that come up cleanly and go again at the next show.",
+    category: "Carpet Tiles",
+    cluster: "hospitality-spaces",
+    tags: ["Carpet Tiles", "Exhibitions", "Retail"],
+    author: "GAIA by Sanson Floorings",
+    location: "New Delhi",
+    publishedDate: "2026-12-30",
+    reviewedBy: {
+      name: "Viren Jain",
+      role: "BDM, GAIA by Sanson Floorings",
+      url: "https://www.linkedin.com/in/virejain",
+    },
+    reviewedDate: "2026-12-30",
+    readTime: "5 min read",
+    coverImage:
+      "/Images/Blogs/carpet-tiles-for-exhibition-stalls/hero-isometric-stall-carpet-tile-floor-illustration.webp",
+    coverImageAlt:
+      "Isometric illustration of an exhibition stall with two walls, a gold fascia, a counter and a display plinth on a floor of navy, grey-blue, cream and gold carpet tiles",
+    ogImage:
+      "/Images/Blogs/carpet-tiles-for-exhibition-stalls/og-carpet-tiles-for-exhibition-stalls.jpg",
+    relatedProduct: {
+      name: "Carpet Tiles",
+      path: "/carpet-tiles",
+    },
+    faqs: [
+      {
+        question: "Can carpet tiles be glued at an exhibition hall?",
+        answer:
+          "Usually not. Most venues allow only removable double-sided tape. Follow the organiser's manual.",
+      },
+      {
+        question: "How quickly can a stall be carpeted with tiles?",
+        answer:
+          "Laying itself is quick once the floor or platform is ready. Cutting around structures takes most of the time.",
+      },
+      {
+        question: "Which colours hide dirt best at a show?",
+        answer:
+          "Mid-tone colours with some texture or pattern hide footmarks better than very pale or very dark plain tiles.",
+      },
+      {
+        question: "Can tiles go over the organiser's aisle carpet?",
+        answer:
+          "Stall flooring normally replaces carpet within the stall footprint. Check whether the organiser lays carpet in stalls or only in aisles.",
+      },
+    ],
+  },
+  {
     id: 115,
     slug: "acoustic-panel-price-in-india",
     title: "Acoustic Panel Price in India: What Drives the Cost",
